@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="styles.css?v=tools-20260911-1">
   <link rel="stylesheet" href="inspiration.css?v=88b36ddc1665">
   <link rel="stylesheet" href="main-navigation.css?v=9.7v01">
+  <link rel="stylesheet" href="guide-expansion.css?v=guide-release-1127">
 </head>
 <body>
   <header class="site-header">
@@ -19,8 +20,8 @@
 
 
   <nav class="tabs" aria-label="主导航">
+    <button class="tab" type="button" data-view="inspiration">灵感探索 <span id="inspo-total-count">420</span></button>
     <button class="tab active" type="button" data-view="library">视觉库 <span id="total-count">0</span></button>
-    <button class="tab" type="button" data-view="inspiration">灵感探索 <span id="inspo-total-count">317</span></button>
     <button class="tab" type="button" data-view="brand-guidelines">品牌规范</button>
     <button class="tab" type="button" data-view="design-tools">设计工具</button>
     <button class="tab" type="button" disabled>收藏 <span id="saved-count">0</span></button>
@@ -39,6 +40,7 @@
             人物素材库 <span id="character-count">0</span>
           </button>
           <button class="chip" type="button" data-category="character-action">人物动作库 <span id="character-action-count">0</span></button>
+          <button class="chip" type="button" data-category="benefit-expression">权益表达 <span id="benefit-count">4</span></button>
         </div>
         <label class="search-wrap">
           <span class="sr-only">搜索图库</span>
@@ -155,11 +157,13 @@
             <span class="tool-showcase-visual"><img src="assets/tools/fashion-makeover/cover.webp" alt="人物潮流换装案例预览"></span>
             <span class="tool-showcase-copy"><span><strong>人物潮流换装</strong><small>一键给人物换多套潮流服饰</small></span><b>查看工具详情 →</b></span>
           </button>
+          <button class="tool-showcase-card" id="open-appstore-tool" type="button"><span class="tool-showcase-visual appstore-cover"><img src="assets/guide-library/appstore-A1.png" alt="文字样式模板骨架"><img src="assets/guide-library/appstore-B2.png" alt="图片套用模板骨架"><img src="assets/guide-library/appstore-C1.png" alt="AI 视频模板骨架"></span><span class="tool-showcase-copy"><span><strong>应用商店模板</strong><small>按功能选骨架，替换内容后延展</small></span><b>选择模板 →</b></span></button>
         </div>
         <p class="tool-gallery-note">更多经过真实项目验证的设计工具会逐步加入。</p>
       </div>
 
 
+<article class="tool-detail appstore-detail" id="appstore-tool-detail" hidden><button class="tool-detail-back" id="back-from-appstore" type="button">← 返回全部工具</button><header class="resource-heading"><div><span class="resource-kicker">APP STORE TEMPLATES</span><h1>先选骨架，再填内容</h1><p>根据要表达的功能选择模板，保留布局结构，替换素材、文案和背景。</p></div><a class="resource-source" href="https://bytedance.larkoffice.com/docx/RLmgd2uNGoXBhbxVuyXcFf64nkh" target="_blank" rel="noopener noreferrer">查看使用指南 ↗</a></header><div class="template-filters" id="template-filters" aria-label="模板用途筛选"></div><div class="template-grid" id="template-grid"></div><section class="template-next"><div><h2>母版确定后，继续做多语言延展</h2><p>替换 SLOT 内容后，使用现有工具批量适配文案、检查排版并导出。</p></div><button class="tool-button primary" id="template-to-multilingual" type="button">多语言设计延展 →</button></section></article>
         <article class="tool-detail" id="multilingual-tool-detail" hidden>
           <button class="tool-detail-back" id="back-to-tool-gallery" type="button">← 返回全部工具</button>
           <header class="tool-hero">
@@ -334,7 +338,7 @@
   </dialog>
 
 
-  <script type="module" src="app.js?v=tools-20260911-2"></script>
+  <script type="module" src="app.js?v=guide-release-1127"></script>
   <script type="module" src="inspiration-public.js?v=3f4a9d5475ba"></script>
 </body>
 </html>

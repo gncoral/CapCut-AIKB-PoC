@@ -123,5 +123,137 @@
       "灰调松弛"
     ],
     "syncedAt": "2026-08-13T06:13:55.386Z"
+  },
+  {
+    "id": "lark:character:CH006",
+    "code": "CH006",
+    "alias": "黑裙金环",
+    "source": "lark",
+    "category": "character-library",
+    "src": "assets/guide-library/CH006-views.png",
+    "viewsSrc": "assets/guide-library/CH006-views.png",
+    "detailsSrc": "assets/guide-library/CH006-details.png",
+    "thumbnailSrc": "assets/guide-library/CH006-views-preview.jpg",
+    "detailsPreviewSrc": "assets/guide-library/CH006-details-preview.jpg",
+    "prompt": "请保持上传参考图中的同一个人物。\nIdentity Lock：强锁定人物身份。\n保持原始脸部比例、五官关系、眼睛形态与眼神气质、鼻唇比例、面部轮廓、年龄感、身体比例和整体人物辨识度。\n保留参考图中的低盘发、脸颊两侧的碎发、金色圆环耳饰，黑色细肩带短裙和黑色长靴。\n保持人物原始气质，不重新设计人物，不生成模板化人物。避免过度美化、磨皮、塑料皮肤、过度锐化、改变脸型或年龄感。\n允许按需求变化动作、场景、机位、摄影风格和光影氛围；除非明确要求，否则保留原始服装、发型和关键配饰。",
+    "tags": [
+      "人物素材库",
+      "海外",
+      "三视图",
+      "脸部身份卡",
+      "Prompt"
+    ],
+    "url": "https://bytedance.larkoffice.com/docx/QiswdQ5ByoJa5fx0DxCc4fmon9V",
+    "syncedAt": "2026-10-30"
+  },
+  {
+    "id": "lark:character:CH007",
+    "code": "CH007",
+    "alias": "工装头巾",
+    "source": "lark",
+    "category": "character-library",
+    "src": "assets/guide-library/CH007-views.png",
+    "viewsSrc": "assets/guide-library/CH007-views.png",
+    "detailsSrc": "assets/guide-library/CH007-details.png",
+    "thumbnailSrc": "assets/guide-library/CH007-views-preview.jpg",
+    "detailsPreviewSrc": "assets/guide-library/CH007-details-preview.jpg",
+    "prompt": "请保持上传参考图中的同一个人物。\nIdentity Lock：强锁定人物身份。\n保持原始脸部比例、五官关系、眼睛形态与眼神气质、鼻唇比例、面部轮廓、年龄感、身体比例和整体人物辨识度。\n保留参考图中的浅色短发与彩色头巾、白色背心、迷彩工装短裤和运动鞋。\n保持人物原始气质，不重新设计人物，不生成模板化人物。避免过度美化、磨皮、塑料皮肤、过度锐化、改变脸型或年龄感。\n允许按需求变化动作、场景、机位、摄影风格和光影氛围；除非明确要求，否则保留原始服装、发型和关键配饰。",
+    "tags": [
+      "人物素材库",
+      "海外",
+      "三视图",
+      "脸部身份卡",
+      "Prompt"
+    ],
+    "url": "https://bytedance.larkoffice.com/docx/QiswdQ5ByoJa5fx0DxCc4fmon9V",
+    "syncedAt": "2026-10-30"
+  },
+  {
+    "id": "lark:character:CH008",
+    "code": "CH008",
+    "alias": "短发皮草",
+    "source": "lark",
+    "category": "character-library",
+    "src": "assets/guide-library/CH008-views.png",
+    "viewsSrc": "assets/guide-library/CH008-views.png",
+    "detailsSrc": "assets/guide-library/CH008-details.png",
+    "thumbnailSrc": "assets/guide-library/CH008-views-preview.jpg",
+    "detailsPreviewSrc": "assets/guide-library/CH008-details-preview.jpg",
+    "prompt": "请保持上传参考图中的同一个人物。\nIdentity Lock：强锁定人物身份。\n保持原始脸部比例、五官关系、眼睛形态与眼神气质、鼻唇比例、面部轮廓、年龄感、身体比例和整体人物辨识度。\n保留参考图中的浅金色贴头短发、白色短上衣、黑色长裤与皮草装饰长靴。\n保持人物原始气质，不重新设计人物，不生成模板化人物。避免过度美化、磨皮、塑料皮肤、过度锐化、改变脸型或年龄感。\n允许按需求变化动作、场景、机位、摄影风格和光影氛围；除非明确要求，否则保留原始服装、发型和关键配饰。",
+    "tags": [
+      "人物素材库",
+      "海外",
+      "三视图",
+      "脸部身份卡",
+      "Prompt"
+    ],
+    "url": "https://bytedance.larkoffice.com/docx/QiswdQ5ByoJa5fx0DxCc4fmon9V",
+    "syncedAt": "2026-10-30"
+  },
+  {
+    "id": "lark:character:CH009",
+    "code": "CH009",
+    "alias": "黑衣白袜",
+    "source": "lark",
+    "category": "character-library",
+    "src": "assets/guide-library/CH009-views.png",
+    "viewsSrc": "assets/guide-library/CH009-views.png",
+    "detailsSrc": "assets/guide-library/CH009-details.png",
+    "thumbnailSrc": "assets/guide-library/CH009-views-preview.jpg",
+    "detailsPreviewSrc": "assets/guide-library/CH009-details-preview.jpg",
+    "prompt": "请保持上传参考图中的同一个人物。\nIdentity Lock：强锁定人物身份。\n保持原始脸部比例、五官关系、眼睛形态与眼神气质、鼻唇比例、面部轮廓、年龄感、身体比例和整体人物辨识度。\n保留参考图中的深色盘发与自然卷曲碎发、黑色高领上衣和短裤、白色长袜及尖头鞋。\n保持人物原始气质，不重新设计人物，不生成模板化人物。避免过度美化、磨皮、塑料皮肤、过度锐化、改变脸型或年龄感。\n允许按需求变化动作、场景、机位、摄影风格和光影氛围；除非明确要求，否则保留原始服装、发型和关键配饰。",
+    "tags": [
+      "人物素材库",
+      "海外",
+      "三视图",
+      "脸部身份卡",
+      "Prompt"
+    ],
+    "url": "https://bytedance.larkoffice.com/docx/QiswdQ5ByoJa5fx0DxCc4fmon9V",
+    "syncedAt": "2026-10-30"
+  },
+  {
+    "id": "lark:character:CH010",
+    "code": "CH010",
+    "alias": "彩织蓝帽",
+    "source": "lark",
+    "category": "character-library",
+    "src": "assets/guide-library/CH010-views.png",
+    "viewsSrc": "assets/guide-library/CH010-views.png",
+    "detailsSrc": "assets/guide-library/CH010-details.png",
+    "thumbnailSrc": "assets/guide-library/CH010-views-preview.jpg",
+    "detailsPreviewSrc": "assets/guide-library/CH010-details-preview.jpg",
+    "prompt": "请保持上传参考图中的同一个人物。\nIdentity Lock：强锁定人物身份。\n保持原始脸部比例、五官关系、眼睛形态与眼神气质、鼻唇比例、面部轮廓、年龄感、身体比例和整体人物辨识度。\n保留参考图中的带透明珠饰的细辫、蓝白钩织帽、彩色针织外套、黑色工装裤与红黑运动鞋。\n保持人物原始气质，不重新设计人物，不生成模板化人物。避免过度美化、磨皮、塑料皮肤、过度锐化、改变脸型或年龄感。\n允许按需求变化动作、场景、机位、摄影风格和光影氛围；除非明确要求，否则保留原始服装、发型和关键配饰。",
+    "tags": [
+      "人物素材库",
+      "海外",
+      "三视图",
+      "脸部身份卡",
+      "Prompt"
+    ],
+    "url": "https://bytedance.larkoffice.com/docx/QiswdQ5ByoJa5fx0DxCc4fmon9V",
+    "syncedAt": "2026-10-30"
+  },
+  {
+    "id": "lark:character:CH011",
+    "code": "CH011",
+    "alias": "橘绒工装",
+    "source": "lark",
+    "category": "character-library",
+    "src": "assets/guide-library/CH011-views.png",
+    "viewsSrc": "assets/guide-library/CH011-views.png",
+    "detailsSrc": "assets/guide-library/CH011-details.png",
+    "thumbnailSrc": "assets/guide-library/CH011-views-preview.jpg",
+    "detailsPreviewSrc": "assets/guide-library/CH011-details-preview.jpg",
+    "prompt": "请保持上传参考图中的同一个人物。\nIdentity Lock：强锁定人物身份。\n保持原始脸部比例、五官关系、眼睛形态与眼神气质、鼻唇比例、面部轮廓、年龄感、身体比例和整体人物辨识度。\n保留参考图中的短发绺、黄色窄框眼镜、橘色绒面外套、橄榄绿工装裤和黑白运动鞋。\n保持人物原始气质，不重新设计人物，不生成模板化人物。避免过度美化、磨皮、塑料皮肤、过度锐化、改变脸型或年龄感。\n允许按需求变化动作、场景、机位、摄影风格和光影氛围；除非明确要求，否则保留原始服装、发型和关键配饰。",
+    "tags": [
+      "人物素材库",
+      "海外",
+      "三视图",
+      "脸部身份卡",
+      "Prompt"
+    ],
+    "url": "https://bytedance.larkoffice.com/docx/QiswdQ5ByoJa5fx0DxCc4fmon9V",
+    "syncedAt": "2026-10-30"
   }
 ]

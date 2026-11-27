@@ -6,6 +6,8 @@ const CATEGORY_ACTION = 'character-action';
 const state = {
   images: [],
   characters: [],
+  resources: [],
+  resourceType: "overview",
   category: 'all',
   style: 'all',
   backgroundBrand: 'all',
@@ -39,6 +41,7 @@ const toolImagePreview = document.querySelector('#tool-image-preview');
 const toolImageTitle = document.querySelector('#tool-image-title');
 const toolGallery = document.querySelector('#tool-gallery');
 const multilingualToolDetail = document.querySelector('#multilingual-tool-detail');
+const appstoreToolDetail = document.querySelector('#appstore-tool-detail');
 const fashionMakeoverToolDetail = document.querySelector('#fashion-makeover-tool-detail');
 const backgroundStyles = ['柔焦色场', '抽象扩散', '极简3D'];
 const backgroundBrands = ['即梦', '小云雀'];
@@ -236,16 +239,18 @@ document.querySelector('.tabs').addEventListener('click', event => {
     view.hidden = view.id !== `${tab.dataset.view}-view`;
   });
   if (tab.dataset.view === 'design-tools') showToolGallery();
-  if (location.hash !== `#${tab.dataset.view}`) history.replaceState(null, '', `#${tab.dataset.view}`);
+  if (location.hash !== `#${tab.dataset.view}`) history.replaceState(null, '', location.pathname + location.search + `#${tab.dataset.view}`);
 });
 
 function showToolGallery() {
+  appstoreToolDetail.hidden = true;
   toolGallery.hidden = false;
   multilingualToolDetail.hidden = true;
   fashionMakeoverToolDetail.hidden = true;
 }
 
 function showMultilingualTool() {
+  appstoreToolDetail.hidden = true;
   toolGallery.hidden = true;
   multilingualToolDetail.hidden = false;
   fashionMakeoverToolDetail.hidden = true;
@@ -253,6 +258,7 @@ function showMultilingualTool() {
 }
 
 function showFashionMakeoverTool() {
+  appstoreToolDetail.hidden = true;
   toolGallery.hidden = true;
   multilingualToolDetail.hidden = true;
   fashionMakeoverToolDetail.hidden = false;
@@ -323,6 +329,7 @@ function characterThumbnailName(character) {
 
 
 function characterCardImage(character, folder) {
+  if (character.source === "lark") return character.thumbnailSrc || character.viewsSrc;
   const name = characterThumbnailName(character);
   return name ? `assets/${folder}/${name}?v=progressive-images-2` : (character.thumbnailSrc || character.viewsSrc || character.src);
 }
@@ -494,6 +501,7 @@ async function openCharacter(character) {
   characterDetailName.textContent = character.alias;
   characterDetailPrompt.textContent = character.prompt || '这个人物还没有填写 Prompt。';
   characterDetailSource.href = character.url || character.src;
+  characterDetailSource.textContent = character.source === 'lark' ? '打开人物资产文档 ↗' : '打开 Figma 源画板 ↗';
   copyCharacterPrompt.dataset.prompt = character.prompt || '';
   copyCharacterPrompt.textContent = '复制 Prompt';
   copyCharacterViews.textContent = '复制三视图';
@@ -638,20 +646,24 @@ function makeCharacterCard(character) {
 function render() {
   const filteredImages = state.category === CATEGORY_CHARACTER ? [] : state.images.filter(matches);
   const filteredCharacters = state.characters.filter(matchesCharacter);
+  const filteredResources = state.resources.filter(resource => (state.category === "all" || state.category === "benefit-expression") && (state.category !== "benefit-expression" || resource.kind === state.resourceType) && (!state.search || JSON.stringify(resource).toLowerCase().includes(state.search.toLowerCase())));
   const cards = [
     ...filteredImages.map(makeCard),
     ...filteredCharacters.map(makeCharacterCard),
+    ...(state.category === "all" || (state.category === "benefit-expression" && state.resourceType === "overview") ? rightsOverviewCards() : filteredResources.map(makeResourceCard)),
   ];
+  renderRightsFilters();
+  gallery.classList.toggle('resource-gallery', state.category === 'benefit-expression');
   gallery.classList.toggle('character-gallery', state.category === CATEGORY_CHARACTER);
   document.querySelector('.status-hint').textContent = state.category === CATEGORY_ACTION
     ? '人物动作库 · Figma 快照 2026.09.07'
-    : 'Figma 素材由安全的定时任务更新';
+    : state.category === 'benefit-expression' ? '按表达目的分类 · 23 个真实案例' : state.category === CATEGORY_CHARACTER ? '三视图、脸部身份卡与身份锁定 Prompt' : '精选视觉素材 · 保留原始来源';
   gallery.replaceChildren(...cards);
   empty.hidden = cards.length !== 0;
   resultCount.textContent = state.category === CATEGORY_CHARACTER
     ? `${filteredCharacters.length} 个人物`
-    : `${cards.length} 项素材`;
-  totalCount.textContent = state.images.length + state.characters.length;
+    : state.category === "benefit-expression" && state.resourceType === "overview" ? `${cards.length} 类表达 · 23 个案例` : `${cards.length} 项素材`;
+  totalCount.textContent = state.images.length + state.characters.length + state.resources.length;
   modelLaunchCount.textContent = state.images.filter(image => image.category === CATEGORY_MODEL_LAUNCH).length;
   characterCount.textContent = state.characters.length;
   document.querySelector('#character-action-count').textContent = state.images.filter(image => image.category === CATEGORY_ACTION).length;
@@ -799,6 +811,7 @@ document.querySelector('#copy-fashion-command-inline').addEventListener('click',
 
 async function load() {
   try {
+    state.resources = await fetch('data/benefit-cases.json').then(r=>{if(!r.ok)throw Error('权益表达读取失败');return r.json()});
     const imageResponse = await fetch('data/images.json');
     if (!imageResponse.ok) throw new Error(`图片库读取失败 HTTP ${imageResponse.status}`);
     const images = await imageResponse.json();
@@ -838,4 +851,82 @@ async function load() {
 }
 
 
+function el(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+function resourceLink(text, href, className = 'resource-source') {
+  const link = el('a', className, text);
+  link.href = href; link.target = '_blank'; link.rel = 'noopener noreferrer';
+  return link;
+}
+const resourceDialog = el('dialog','resource-dialog');
+resourceDialog.setAttribute('aria-labelledby','resource-dialog-title');
+const resourceClose = el('button','resource-close');
+resourceClose.type='button';resourceClose.setAttribute('aria-label','关闭权益详情');
+resourceClose.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+resourceClose.addEventListener('click',()=>resourceDialog.close());
+const resourceBody = el('div','resource-dialog-body');resourceDialog.append(resourceClose,resourceBody);document.body.append(resourceDialog);
+resourceDialog.addEventListener('click',e=>{if(e.target===resourceDialog){const r=resourceDialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)resourceDialog.close();}});
+function caseImage(item, full=false) {
+ const img=el('img','rights-case-image');img.src=full?item.src:item.previewSrc;img.alt=item.title+' · 原始项目案例';img.loading=full?'eager':'lazy';img.decoding='async';return img;
+}
+function openResource(item) {
+ resourceBody.replaceChildren();const heading=el('h2','',item.title);heading.id='resource-dialog-title';
+ const visual=el('div','rights-case-full');visual.append(caseImage(item,true));
+ resourceBody.append(el('span','resource-kicker',item.typeTitle+' · '+item.brand),heading,el('p','resource-lead',item.summary),visual,el('h3','','表达要点'));
+ const steps=el('ol','resource-steps');item.structure.forEach(s=>steps.append(el('li','',s)));
+ resourceBody.append(steps,el('p','resource-tip',item.tip),resourceLink('打开原图 ↗',item.src),document.createTextNode('　'),resourceLink('查看原文档 ↗',item.sourceUrl));resourceDialog.showModal();
+}
+function makeResourceCard(item) {
+ const card=el('article','resource-card');const open=el('button','resource-art-button');open.type='button';open.setAttribute('aria-label','查看'+item.title);open.append(caseImage(item));open.addEventListener('click',()=>openResource(item));
+ const body=el('div','resource-card-body');body.append(el('span','resource-kicker',item.typeTitle+' · '+item.brand),el('h2','',item.title),el('p','',item.summary));
+ const footer=el('div','resource-card-footer');const detail=el('button','','查看案例大图 →');detail.type='button';detail.addEventListener('click',()=>openResource(item));footer.append(detail,resourceLink('原文档 ↗',item.sourceUrl));body.append(footer);card.append(open,body);return card;
+}
+const rightsGroups=[
+ {kind:'compare',label:'效果对比',question:'用了之后，效果好在哪里？',summary:'用同一素材的前后变化，直接证明效果提升。',use:'去水印 · 高清导出 · 美颜美体',ids:['01','02','04'],steps:'原始画面 → 处理结果 → 关键差异'},
+ {kind:'process',label:'功能说明',question:'这个功能，能帮我做什么？',summary:'把输入、处理和结果串起来，说明功能如何起作用。',use:'AI 文字成片 · 智能字幕 · AI 剪辑',ids:['05','08','10'],steps:'输入需求 → 自动处理 → 输出结果'},
+ {kind:'content',label:'内容扩展',question:'开通后，能获得更多什么？',summary:'展示真实内容与容量，让更多选择、更大空间看得见。',use:'海量模板 · 商用音乐 · 团队空间',ids:['15','16','17'],steps:'代表内容 → 阵列展开 → 数量或容量'},
+ {kind:'member',label:'会员权益',question:'为什么值得开通这个会员？',summary:'突出会员身份、专属能力或优惠，说明开通价值。',use:'会员升级 · 广告解锁 · 优惠订阅',ids:['19','21','22'],steps:'会员身份 → 专属权益 → 开通条件'}
+];
+function selectRightsGroup(kind){state.category='benefit-expression';state.resourceType=kind;document.querySelectorAll('[data-category]').forEach(b=>b.classList.toggle('active',b.dataset.category===state.category));render();}
+function makeRightsGroupCard(group){
+ const items=state.resources.filter(i=>i.kind===group.kind);const card=el('article','rights-group-card');
+ const open=el('button','rights-group-open');open.type='button';open.setAttribute('aria-label','浏览'+group.label+'案例');
+ const art=el('div','rights-group-images');for(const id of group.ids){const item=items.find(i=>i.id==='rights-case-'+id);if(item)art.append(caseImage(item));}open.append(art);
+ const body=el('div','rights-group-copy');body.append(el('span','resource-kicker',group.label+' · '+items.length+' 个案例'),el('h2','',group.question),el('p','',group.summary),el('div','rights-group-use',group.use),el('div','rights-group-steps',group.steps),el('span','rights-group-action','浏览'+group.label+'案例 →'));open.append(body);open.addEventListener('click',()=>selectRightsGroup(group.kind));card.append(open);return card;
+}
+function rightsOverviewCards(){return rightsGroups.filter(g=>!state.search||JSON.stringify(g).toLowerCase().includes(state.search.toLowerCase())||state.resources.some(i=>i.kind===g.kind&&JSON.stringify(i).toLowerCase().includes(state.search.toLowerCase()))).map(makeRightsGroupCard);}
+function renderRightsFilters(){
+ let row=document.querySelector('#rights-type-filter');if(!row){row=el('div','rights-navigation');row.id='rights-type-filter';gallery.before(row);}
+ row.hidden=state.category!=='benefit-expression';row.replaceChildren();
+ const overview=state.resourceType==='overview';const current=rightsGroups.find(g=>g.kind===state.resourceType);
+ const intro=el('div','rights-intro');intro.append(el('h1','',overview?'你想向用户说明什么？':current.question),el('p','',overview?'先选表达目的，再看对应案例。四类均保留真实项目原图与表达要点。':current.summary+' 适用：'+current.use));row.append(intro);
+ const nav=el('div','template-filters');for(const [kind,label] of [['overview','分类总览'],...rightsGroups.map(g=>[g.kind,g.label])]){
+ const count=state.resources.filter(i=>i.kind===kind).length;const btn=el('button',state.resourceType===kind?'active':'',label+(kind==='overview'?'':' '+count));btn.type='button';btn.setAttribute('aria-pressed',String(state.resourceType===kind));btn.addEventListener('click',()=>{state.resourceType=kind;render();});nav.append(btn);}row.append(nav);
+ gallery.classList.toggle('rights-overview',state.category==='benefit-expression'&&overview);
+ document.querySelector('#benefit-count').textContent=state.resources.length;
+}
+let templateItems=[];let templateGroup='全部';
+async function loadAppstoreTemplates(){
+  if(!templateItems.length){const r=await fetch('data/appstore-templates.json');if(!r.ok)throw Error('模板读取失败');templateItems=await r.json();}
+  const filters=document.querySelector('#template-filters');filters.replaceChildren();
+  for(const group of ['全部','素材应用','模板套用','AI 生成','能力总览']){const b=el('button',group===templateGroup?'active':'',group);b.type='button';b.setAttribute('aria-pressed',String(group===templateGroup));b.addEventListener('click',()=>{templateGroup=group;loadAppstoreTemplates();});filters.append(b);}
+  const grid=document.querySelector('#template-grid');grid.replaceChildren();
+  for(const item of templateItems.filter(i=>templateGroup==='全部'||i.group===templateGroup)){
+    const card=el('article','template-card');const visual=el('div','template-card-visual');const image=el('img');image.src=item.src;image.alt=item.title+'原始 Figma 骨架';image.loading='lazy';visual.append(image);
+    const text=el('div','template-card-copy');text.append(el('span','resource-kicker',item.code+' · '+item.group),el('h2','',item.title),el('p','',item.use),el('div','template-structure',item.structure),resourceLink('在 Figma 中使用 ↗',item.sourceUrl));card.append(visual,text);grid.append(card);
+  }
+}
+document.querySelector('#open-appstore-tool').addEventListener('click',()=>{
+  toolGallery.hidden=true;multilingualToolDetail.hidden=true;fashionMakeoverToolDetail.hidden=true;appstoreToolDetail.hidden=false;
+  loadAppstoreTemplates().catch(e=>{document.querySelector('#template-grid').textContent=e.message;});window.scrollTo({top:0,behavior:'smooth'});
+});
+document.querySelector('#back-from-appstore').addEventListener('click',showToolGallery);
+document.querySelector('#template-to-multilingual').addEventListener('click',showMultilingualTool);
+
 await load();
+if(new URLSearchParams(location.search).get('category')){document.querySelector('[data-category="'+new URLSearchParams(location.search).get('category')+'"]')?.click();}
+if(new URLSearchParams(location.search).get('tool')==='appstore'){document.querySelector('[data-view="design-tools"]').click();document.querySelector('#open-appstore-tool').click();}

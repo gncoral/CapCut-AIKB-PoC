@@ -5415,6 +5415,1662 @@
       ],
       "prompt": "商业时尚人物摄影，仰卧地面、单臂上举扶头，俯拍全身，彩色几何地面，身体重心和支点清晰，关键手臂、手势、腿部与鞋履完整留在画面内，人物轮廓明确，年轻潮流造型，干净自然光，适合品牌海报的人物动作参考，3:4 构图，无文字，无水印，无标志，无多余人物",
       "collectedAt": "2026-09-12"
+    },
+    {
+      "id": "openai-chatgpt-whatsapp-transition",
+      "category": "model-launch-background",
+      "title": "薄荷绿与桃粉的轻柔交界",
+      "src": "assets/inspiration-inbox/7a5d283d2f5aac8c1361a79ed886c9f29e396e24ee2baa4e05639eac8d1a6974.png",
+      "previewSrc": "assets/inspiration-previews/7a5d283d2f5aac8c1361a79ed886c9f29e396e24ee2baa4e05639eac8d1a6974.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/chatgpt-whatsapp-transition/",
+      "reason": "左侧薄荷绿沿宽缓弧线融入右侧浅桃粉，右上奶油黄提亮，中央平缓低对比留白；仅参考底层配色与光场，保留原图标志或标题。",
+      "tags": [
+        "薄荷绿、浅桃粉、奶油黄",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用薄荷绿、浅桃粉、奶油黄配色，左侧薄荷绿沿宽缓弧线融入右侧浅桃粉，右上奶油黄提亮，中央平缓低对比留白。边缘柔焦、细微均匀颗粒，连续光场铺满画面，保留开阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免生硬分割和脏暗色块。",
+      "collectedAt": "2026-10-29"
+    },
+    {
+      "id": "openai-expert-council-on-well-being-and-ai",
+      "category": "model-launch-background",
+      "title": "浅蓝光雾与底部杏色微光",
+      "src": "assets/inspiration-inbox/17b16887e12757a1d2946912e2035f3f5ace7d21f8450a7024cbc6e7ee971cf3.png",
+      "previewSrc": "assets/inspiration-previews/17b16887e12757a1d2946912e2035f3f5ace7d21f8450a7024cbc6e7ee971cf3.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/expert-council-on-well-being-and-ai/",
+      "reason": "浅蓝宽光由右侧斜向进入，青白柔光形成通透上半部，左下浅杏微光平缓融入低细节色面；仅参考底层配色与光场，保留原图标志或标题。",
+      "tags": [
+        "浅蓝、青白、淡紫、浅杏",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用浅蓝、青白、淡紫、浅杏配色，浅蓝宽光由右侧斜向进入，青白柔光形成通透上半部，左下浅杏微光平缓融入低细节色面。边缘柔焦、细微均匀颗粒，连续光场铺满画面，保留开阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免生硬分割和脏暗色块。",
+      "collectedAt": "2026-10-29"
+    },
+    {
+      "id": "openai-openai-servicenow-partnership-expansion",
+      "category": "model-launch-background",
+      "title": "淡紫光雾中的桃粉侧光",
+      "src": "assets/inspiration-inbox/fe0a3c2b46e1f9fe86676fb75275a052e8d129016ed56b420491178c8bfa3e36.png",
+      "previewSrc": "assets/inspiration-previews/fe0a3c2b46e1f9fe86676fb75275a052e8d129016ed56b420491178c8bfa3e36.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/openai-servicenow-partnership-expansion/",
+      "reason": "淡紫光雾铺满全幅，左下柔蓝弧面缓慢上扬，右侧桃粉侧光融入中央低细节留白；仅参考底层配色与光场，保留原图标志或标题。",
+      "tags": [
+        "浅紫、淡粉、柔蓝",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用浅紫、淡粉、柔蓝配色，淡紫光雾铺满全幅，左下柔蓝弧面缓慢上扬，右侧桃粉侧光融入中央低细节留白。边缘柔焦、细微均匀颗粒，连续光场铺满画面，保留开阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免生硬分割和脏暗色块。",
+      "collectedAt": "2026-10-29"
+    },
+    {
+      "id": "openai-defining-and-evaluating-political-bias-in-llms",
+      "category": "model-launch-background",
+      "title": "青蓝斜光与紫色柔面",
+      "src": "assets/inspiration-inbox/e8bd5527612cd1d4428247e61ab81430f3564ce9d911a1143a34d0bd5298935a.png",
+      "previewSrc": "assets/inspiration-previews/e8bd5527612cd1d4428247e61ab81430f3564ce9d911a1143a34d0bd5298935a.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/defining-and-evaluating-political-bias-in-llms/",
+      "reason": "一道宽阔钴蓝斜光由左下贯穿右上，左上明亮浅青与右下淡紫在斜光两侧柔焦融合；仅参考底层配色与光场，保留原图标志或标题。",
+      "tags": [
+        "浅青、钴蓝、淡紫",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用浅青、钴蓝、淡紫配色，一道宽阔钴蓝斜光由左下贯穿右上，左上明亮浅青与右下淡紫在斜光两侧柔焦融合。边缘柔焦、细微均匀颗粒，连续光场铺满画面，保留开阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免生硬分割和脏暗色块。",
+      "collectedAt": "2026-10-29"
+    },
+    {
+      "id": "openai-codex-now-generally-available",
+      "category": "model-launch-background",
+      "title": "青蓝与淡紫的开阔交汇",
+      "src": "assets/inspiration-inbox/f1c23b82f186fb58096b447e5d7563add6ceea6daaba022ce2f09d8a6aa6e87f.png",
+      "previewSrc": "assets/inspiration-previews/f1c23b82f186fb58096b447e5d7563add6ceea6daaba022ce2f09d8a6aa6e87f.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/codex-now-generally-available/",
+      "reason": "左侧天青宽色面向右侧浅紫过渡，底部淡蓝与紫色缓缓交融，中央保留开阔柔和色面；仅参考底层配色与光场，保留原图标志或标题。",
+      "tags": [
+        "天青、淡蓝、浅紫",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用天青、淡蓝、浅紫配色，左侧天青宽色面向右侧浅紫过渡，底部淡蓝与紫色缓缓交融，中央保留开阔柔和色面。边缘柔焦、细微均匀颗粒，连续光场铺满画面，保留开阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免生硬分割和脏暗色块。",
+      "collectedAt": "2026-10-29"
+    },
+    {
+      "id": "openai-introducing-apps-in-chatgpt",
+      "category": "model-launch-background",
+      "title": "薄荷青与冰蓝的交错光带",
+      "src": "assets/inspiration-inbox/99a8b7b45d966a3475ccc11cbe23425f5362677463b03d2c5145a125eeabc117.png",
+      "previewSrc": "assets/inspiration-previews/99a8b7b45d966a3475ccc11cbe23425f5362677463b03d2c5145a125eeabc117.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/introducing-apps-in-chatgpt/",
+      "reason": "薄荷青从左上融入冰蓝底色，窄而柔的青白光带由中央向下舒展，留白通透且低细节；仅参考底层配色与光场，保留原图标志或标题。",
+      "tags": [
+        "薄荷青、冰蓝、青白",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用薄荷青、冰蓝、青白配色，薄荷青从左上融入冰蓝底色，窄而柔的青白光带由中央向下舒展，留白通透且低细节。边缘柔焦、细微均匀颗粒，连续光场铺满画面，保留开阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免生硬分割和脏暗色块。",
+      "collectedAt": "2026-10-29"
+    },
+    {
+      "id": "openai-openai-amd-strategic-partnership",
+      "category": "model-launch-background",
+      "title": "浅青色面上的黄绿弧光",
+      "src": "assets/inspiration-inbox/7b2a22dc20a57316748f5ac632cfc5929f85f23dcdc94124c23485ad69440071.png",
+      "previewSrc": "assets/inspiration-previews/7b2a22dc20a57316748f5ac632cfc5929f85f23dcdc94124c23485ad69440071.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/openai-amd-strategic-partnership/",
+      "reason": "浅青铺满大部分画面，底部黄绿宽缓弧光斜向延伸，右上薄荷绿轻轻收深，中央明亮平缓；仅参考底层配色与光场，保留原图标志或标题。",
+      "tags": [
+        "浅青、薄荷绿、黄绿",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用浅青、薄荷绿、黄绿配色，浅青铺满大部分画面，底部黄绿宽缓弧光斜向延伸，右上薄荷绿轻轻收深，中央明亮平缓。边缘柔焦、细微均匀颗粒，连续光场铺满画面，保留开阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免生硬分割和脏暗色块。",
+      "collectedAt": "2026-10-29"
+    },
+    {
+      "id": "openai-introducing-agentkit",
+      "category": "model-launch-background",
+      "title": "暖桃底光与蓝色扇形光雾",
+      "src": "assets/inspiration-inbox/6241b53b1088f607fa93f22f9d7e5a71fef120a00a072d3038cc3743017a1263.png",
+      "previewSrc": "assets/inspiration-previews/6241b53b1088f607fa93f22f9d7e5a71fef120a00a072d3038cc3743017a1263.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/introducing-agentkit/",
+      "reason": "蓝色宽色面上叠加柔焦扇形浅光，光雾从上方舒展向中心，左下暖桃光平缓托起中央色面；仅参考底层配色与光场，保留原图标志或标题。",
+      "tags": [
+        "天蓝、灰蓝、暖桃",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用天蓝、灰蓝、暖桃配色，蓝色宽色面上叠加柔焦扇形浅光，光雾从上方舒展向中心，左下暖桃光平缓托起中央色面。边缘柔焦、细微均匀颗粒，连续光场铺满画面，保留开阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免生硬分割和脏暗色块。",
+      "collectedAt": "2026-10-29"
+    },
+    {
+      "id": "openai-samsung-and-sk-join-stargate",
+      "category": "model-launch-background",
+      "title": "电蓝与青色斜向流光",
+      "src": "assets/inspiration-inbox/ed1ef2df0fe6349f4804c9f5bd6fe98e50138301981fcd0d8bf6da9d5d49ee89.png",
+      "previewSrc": "assets/inspiration-previews/ed1ef2df0fe6349f4804c9f5bd6fe98e50138301981fcd0d8bf6da9d5d49ee89.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/samsung-and-sk-join-stargate/",
+      "reason": "电蓝光场斜向流动，右上青蓝明亮开阔，右下紫红窄光带顺着蓝色走势缓慢交融；仅参考底层配色与光场，保留原图标志或标题。",
+      "tags": [
+        "电蓝、青蓝、紫红",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用电蓝、青蓝、紫红配色，电蓝光场斜向流动，右上青蓝明亮开阔，右下紫红窄光带顺着蓝色走势缓慢交融。边缘柔焦、细微均匀颗粒，连续光场铺满画面，保留开阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免生硬分割和脏暗色块。",
+      "collectedAt": "2026-10-29"
+    },
+    {
+      "id": "openai-introducing-parental-controls",
+      "category": "model-launch-background",
+      "title": "蓝白斜光与杏色底光",
+      "src": "assets/inspiration-inbox/35af80241da7e54b177c43efdfe44d65249b378660d46fd08c364551a519acf7.png",
+      "previewSrc": "assets/inspiration-previews/35af80241da7e54b177c43efdfe44d65249b378660d46fd08c364551a519acf7.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/introducing-parental-controls/",
+      "reason": "冰白与浅蓝宽光从左上斜向舒展，右下天蓝色面平缓延伸，左下浅杏暖光融入底部；仅参考底层配色与光场，保留原图标志或标题。",
+      "tags": [
+        "浅蓝、冰白、浅杏",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用浅蓝、冰白、浅杏配色，冰白与浅蓝宽光从左上斜向舒展，右下天蓝色面平缓延伸，左下浅杏暖光融入底部。边缘柔焦、细微均匀颗粒，连续光场铺满画面，保留开阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免生硬分割和脏暗色块。",
+      "collectedAt": "2026-10-29"
+    },
+    {
+      "id": "openai-combating-online-child-sexual-exploitation-abuse",
+      "category": "model-launch-background",
+      "title": "浅紫与青蓝的放射光场",
+      "src": "assets/inspiration-inbox/69438b90c91d80f6d4f55f45cc49c1418fe4bab7bddbd202202e2ea110b1768b.png",
+      "previewSrc": "assets/inspiration-previews/69438b90c91d80f6d4f55f45cc49c1418fe4bab7bddbd202202e2ea110b1768b.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/combating-online-child-sexual-exploitation-abuse/",
+      "reason": "青蓝柔光从中央向下扩散，左上与右下浅紫雾带自然交融，右上薄荷青保持清透层次；仅参考底层配色与光场，保留原图标志或标题。",
+      "tags": [
+        "浅紫、青蓝、薄荷青",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用浅紫、青蓝、薄荷青配色，青蓝柔光从中央向下扩散，左上与右下浅紫雾带自然交融，右上薄荷青保持清透层次。边缘柔焦、细微均匀颗粒，连续光场铺满画面，保留开阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免生硬分割和脏暗色块。",
+      "collectedAt": "2026-10-29"
+    },
+    {
+      "id": "openai-buy-it-in-chatgpt",
+      "category": "model-launch-background",
+      "title": "淡蓝与浅紫的竖向柔雾",
+      "src": "assets/inspiration-inbox/98001f021498903f22b2f0160a60fd04fea0a60b73ee3241f1268d7077bee250.png",
+      "previewSrc": "assets/inspiration-previews/98001f021498903f22b2f0160a60fd04fea0a60b73ee3241f1268d7077bee250.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/buy-it-in-chatgpt/",
+      "reason": "中部浅蓝竖向光雾向两侧浅紫自然扩散，左上与右下淡粉轻柔提亮，中央色面开阔无硬边；仅参考底层配色与光场，保留原图标志或标题。",
+      "tags": [
+        "浅蓝、浅紫、淡粉",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用浅蓝、浅紫、淡粉配色，中部浅蓝竖向光雾向两侧浅紫自然扩散，左上与右下淡粉轻柔提亮，中央色面开阔无硬边。边缘柔焦、细微均匀颗粒，连续光场铺满画面，保留开阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免生硬分割和脏暗色块。",
+      "collectedAt": "2026-10-29"
+    },
+    {
+      "id": "openai-five-new-stargate-sites",
+      "category": "model-launch-background",
+      "title": "蓝色旋流中的白色宽光",
+      "src": "assets/inspiration-inbox/19ba2f40412863947597f34e8f83cf1999af9ed60358f1045616855fc16ee5d8.png",
+      "previewSrc": "assets/inspiration-previews/19ba2f40412863947597f34e8f83cf1999af9ed60358f1045616855fc16ee5d8.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/five-new-stargate-sites/",
+      "reason": "湖蓝底色形成宽阔旋流，冰白宽光从左侧弯曲向画面下方，亮部与中蓝色场连续融合；仅参考底层配色与光场，保留原图标志或标题。",
+      "tags": [
+        "天蓝、湖蓝、冰白",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用天蓝、湖蓝、冰白配色，湖蓝底色形成宽阔旋流，冰白宽光从左侧弯曲向画面下方，亮部与中蓝色场连续融合。边缘柔焦、细微均匀颗粒，连续光场铺满画面，保留开阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免生硬分割和脏暗色块。",
+      "collectedAt": "2026-10-29"
+    },
+    {
+      "id": "openai-openai-nvidia-systems-partnership",
+      "category": "model-launch-background",
+      "title": "青绿交融的通透光面",
+      "src": "assets/inspiration-inbox/f2f7f4fc24fb8f73626ec337d3e142a2bb56a1bd23916bb2aae38331f27d527e.png",
+      "previewSrc": "assets/inspiration-previews/f2f7f4fc24fb8f73626ec337d3e142a2bb56a1bd23916bb2aae38331f27d527e.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/openai-nvidia-systems-partnership/",
+      "reason": "左侧青蓝宽光与右侧鲜绿自然交融，中部薄荷绿竖向柔光提亮，大片低细节色面明亮通透；仅参考底层配色与光场，保留原图标志或标题。",
+      "tags": [
+        "青蓝、薄荷绿、鲜绿",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用青蓝、薄荷绿、鲜绿配色，左侧青蓝宽光与右侧鲜绿自然交融，中部薄荷绿竖向柔光提亮，大片低细节色面明亮通透。边缘柔焦、细微均匀颗粒，连续光场铺满画面，保留开阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免生硬分割和脏暗色块。",
+      "collectedAt": "2026-10-29"
+    },
+    {
+      "id": "openai-introducing-stargate-uk",
+      "category": "model-launch-background",
+      "title": "浅蓝留白与玫粉侧光",
+      "src": "assets/inspiration-inbox/f3a98ad99e54c5bb0461c758c07a782af587f67aa0cab319d87e4555cf4ec458.png",
+      "previewSrc": "assets/inspiration-previews/f3a98ad99e54c5bb0461c758c07a782af587f67aa0cab319d87e4555cf4ec458.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/introducing-stargate-uk/",
+      "reason": "浅蓝明亮留白占据左侧与上方，右侧玫粉光场向内扩散，经淡紫过渡到中央低细节柔面；仅参考底层配色与光场，保留原图标志或标题。",
+      "tags": [
+        "浅蓝、淡紫、玫粉",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用浅蓝、淡紫、玫粉配色，浅蓝明亮留白占据左侧与上方，右侧玫粉光场向内扩散，经淡紫过渡到中央低细节柔面。边缘柔焦、细微均匀颗粒，连续光场铺满画面，保留开阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免生硬分割和脏暗色块。",
+      "collectedAt": "2026-10-29"
+    },
+    {
+      "id": "openai-building-towards-age-prediction",
+      "category": "model-launch-background",
+      "title": "粉色宽带与薄荷青留白",
+      "src": "assets/inspiration-inbox/aebd5acb00b58db8740e256eede17d3e5bde522164b18ce70a0d649e98ddeb98.png",
+      "previewSrc": "assets/inspiration-previews/aebd5acb00b58db8740e256eede17d3e5bde522164b18ce70a0d649e98ddeb98.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/building-towards-age-prediction/",
+      "reason": "柔粉宽带从左上横向舒展，薄荷青在中部沿斜向曲线穿过，底部柔粉与青白连续融合；仅参考底层配色与光场，保留原图标志或标题。",
+      "tags": [
+        "柔粉、薄荷青、青白",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用柔粉、薄荷青、青白配色，柔粉宽带从左上横向舒展，薄荷青在中部沿斜向曲线穿过，底部柔粉与青白连续融合。边缘柔焦、细微均匀颗粒，连续光场铺满画面，保留开阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免生硬分割和脏暗色块。",
+      "collectedAt": "2026-10-29"
+    },
+    {
+      "id": "openai-how-people-are-using-chatgpt",
+      "category": "model-launch-background",
+      "title": "浅粉与冰蓝的细长流线",
+      "src": "assets/inspiration-inbox/b9e617f66258811e04132b117791e8eb51e06866da32645b8ea9b9a78590ab39.png",
+      "previewSrc": "assets/inspiration-previews/b9e617f66258811e04132b117791e8eb51e06866da32645b8ea9b9a78590ab39.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/how-people-are-using-chatgpt/",
+      "reason": "浅粉柔雾从左上沿斜向细长流线滑入冰蓝底色，右下蓝色微微收深，通幅保留细微颗粒和宽阔留白；仅参考底层配色与光场，保留原图标志或标题。",
+      "tags": [
+        "浅粉、冰蓝、淡紫",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用浅粉、冰蓝、淡紫配色，浅粉柔雾从左上沿斜向细长流线滑入冰蓝底色，右下蓝色微微收深，通幅保留细微颗粒和宽阔留白。边缘柔焦、细微均匀颗粒，连续光场铺满画面，保留开阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免生硬分割和脏暗色块。",
+      "collectedAt": "2026-10-29"
+    },
+    {
+      "id": "openai-us-caisi-uk-aisi-ai-update",
+      "category": "model-launch-background",
+      "title": "饱和蓝色中的浅青斜光",
+      "src": "assets/inspiration-inbox/91e8e373f48d25336a7c32ebfdfff6cb4dccaf97f67d627de190b7cd8b7a19d4.png",
+      "previewSrc": "assets/inspiration-previews/91e8e373f48d25336a7c32ebfdfff6cb4dccaf97f67d627de190b7cd8b7a19d4.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/us-caisi-uk-aisi-ai-update/",
+      "reason": "明蓝底色中一束浅青宽光由左下斜向右上贯穿，光束边缘带极浅紫过渡，光场低细节且连续；仅参考底层配色与光场，保留原图标志或标题。",
+      "tags": [
+        "明蓝、浅青、淡紫",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用明蓝、浅青、淡紫配色，明蓝底色中一束浅青宽光由左下斜向右上贯穿，光束边缘带极浅紫过渡，光场低细节且连续。边缘柔焦、细微均匀颗粒，连续光场铺满画面，保留开阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免生硬分割和脏暗色块。",
+      "collectedAt": "2026-10-29"
+    },
+    {
+      "id": "openai-statement-on-openai-nonprofit-and-pbc",
+      "category": "model-launch-background",
+      "title": "蓝色弧面与暖杏柔光",
+      "src": "assets/inspiration-inbox/e52f68ff0babd5ed79b4fb46c1b83f5ccfaa12785dacc6ecb68eec69a783cdc9.png",
+      "previewSrc": "assets/inspiration-previews/e52f68ff0babd5ed79b4fb46c1b83f5ccfaa12785dacc6ecb68eec69a783cdc9.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/statement-on-openai-nonprofit-and-pbc/",
+      "reason": "天蓝柔面上浮现细长青白弧光，左下暖杏色缓慢过渡到蓝色中央，形成轻柔层次和开阔文案区域；仅参考底层配色与光场，保留原图标志或标题。",
+      "tags": [
+        "天蓝、青白、暖杏",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用天蓝、青白、暖杏配色，天蓝柔面上浮现细长青白弧光，左下暖杏色缓慢过渡到蓝色中央，形成轻柔层次和开阔文案区域。边缘柔焦、细微均匀颗粒，连续光场铺满画面，保留开阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免生硬分割和脏暗色块。",
+      "collectedAt": "2026-10-29"
+    },
+    {
+      "id": "openai-joint-statement-from-openai-and-microsoft",
+      "category": "model-launch-background",
+      "title": "冰蓝光幕与金色角光",
+      "src": "assets/inspiration-inbox/7cd34da71fe8106634ee41419615ee684dafcd94760770501667cf5942600bbd.png",
+      "previewSrc": "assets/inspiration-previews/7cd34da71fe8106634ee41419615ee684dafcd94760770501667cf5942600bbd.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/joint-statement-from-openai-and-microsoft/",
+      "reason": "冰蓝宽光斜向舒展覆盖画面，右上柔金角光沿流线自然融入浅紫过渡，中央留白明亮平缓；仅参考底层配色与光场，保留原图标志或标题。",
+      "tags": [
+        "冰蓝、浅紫、柔金",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用冰蓝、浅紫、柔金配色，冰蓝宽光斜向舒展覆盖画面，右上柔金角光沿流线自然融入浅紫过渡，中央留白明亮平缓。边缘柔焦、细微均匀颗粒，连续光场铺满画面，保留开阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免生硬分割和脏暗色块。",
+      "collectedAt": "2026-10-29"
+    },
+    {
+      "id": "behance-149648449-10cf7f",
+      "category": "character-action",
+      "title": "低蹲托腮的收拢三角构图",
+      "src": "assets/inspiration-inbox/638f7fd0687b7a5c0564418a6278f8c22f3659d199538185a3c742d1709b367b.jpg",
+      "previewSrc": "assets/inspiration-previews/638f7fd0687b7a5c0564418a6278f8c22f3659d199538185a3c742d1709b367b.webp",
+      "source": "Behance",
+      "sourceUrl": "https://www.behance.net/gallery/149648449/Produccion-de-fotos",
+      "reason": "双肘与膝部形成清楚支撑，托腮手势与低蹲轮廓完整，适合人物姿势参考。",
+      "tags": [
+        "低蹲托腮",
+        "正面略低机位"
+      ],
+      "prompt": "时尚人物全身摄影，模特深蹲收拢双腿，两脚掌完整着地，双肘自然撑在膝部，双手从两侧轻托下颌，头部微转并看向镜头。正面略低机位，竖幅构图，头、双臂、手指、膝部与双脚完整清晰，保留头顶和脚下边距；干净浅灰无缝影棚背景，柔和侧光与自然落地阴影，四肢比例真实，手指不粘连，无文字、无标志。",
+      "collectedAt": "2026-10-29"
+    },
+    {
+      "id": "openai-why-language-models-hallucinate",
+      "category": "model-launch-background",
+      "title": "紫青色场中的斜向光丝",
+      "src": "assets/inspiration-inbox/07ef32075c8f8f835fd0ad043d8e63fdfe39eb2668580bc772a30b6d5fb7116c.png",
+      "previewSrc": "assets/inspiration-previews/07ef32075c8f8f835fd0ad043d8e63fdfe39eb2668580bc772a30b6d5fb7116c.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/why-language-models-hallucinate/",
+      "reason": "浅紫细长光丝由左上斜向右下划过青蓝色场，右下湖绿光面自然铺开，细节克制且留白开阔；仅参考底层渐变配色与光场，原图文字和标志保留。",
+      "tags": [
+        "浅紫、青蓝、湖绿",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用浅紫、青蓝、湖绿配色，浅紫细长光丝由左上斜向右下划过青蓝色场，右下湖绿光面自然铺开，细节克制且留白开阔。柔焦边缘与细微均匀颗粒，完整光场铺满画面，保持宽阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块和生硬分割。",
+      "collectedAt": "2026-10-30"
+    },
+    {
+      "id": "openai-vijaye-raji-to-become-cto-of-applications-with-acquisition-of-statsig",
+      "category": "model-launch-background",
+      "title": "深浅蓝的斜向柔带",
+      "src": "assets/inspiration-inbox/ce3c6ff59a57f8431a63e3755732d9d0f6983595a2c7724cbcadc7514bad21de.png",
+      "previewSrc": "assets/inspiration-previews/ce3c6ff59a57f8431a63e3755732d9d0f6983595a2c7724cbcadc7514bad21de.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/vijaye-raji-to-become-cto-of-applications-with-acquisition-of-statsig/",
+      "reason": "浅蓝铺满全幅，钴蓝宽柔带由左下延伸至右上，右侧淡蓝弧面轻柔托起中央明亮色场；仅参考底层渐变配色与光场，原图文字和标志保留。",
+      "tags": [
+        "浅蓝、湖蓝、钴蓝",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用浅蓝、湖蓝、钴蓝配色，浅蓝铺满全幅，钴蓝宽柔带由左下延伸至右上，右侧淡蓝弧面轻柔托起中央明亮色场。柔焦边缘与细微均匀颗粒，完整光场铺满画面，保持宽阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块和生硬分割。",
+      "collectedAt": "2026-10-30"
+    },
+    {
+      "id": "openai-building-more-helpful-chatgpt-experiences-for-everyone",
+      "category": "model-launch-background",
+      "title": "奶黄中心与青蓝柔雾",
+      "src": "assets/inspiration-inbox/ff4cf4a04fe98a5c817bb9d40608ce5499b53b2dbaded1517b7f40c7a5332969.png",
+      "previewSrc": "assets/inspiration-previews/ff4cf4a04fe98a5c817bb9d40608ce5499b53b2dbaded1517b7f40c7a5332969.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/building-more-helpful-chatgpt-experiences-for-everyone/",
+      "reason": "奶黄低对比中心光雾向四角青蓝与淡紫柔面扩散，左下薄荷青轻轻提亮，过渡平缓通透；仅参考底层渐变配色与光场，原图文字和标志保留。",
+      "tags": [
+        "奶黄、浅青、淡蓝、淡紫",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用奶黄、浅青、淡蓝、淡紫配色，奶黄低对比中心光雾向四角青蓝与淡紫柔面扩散，左下薄荷青轻轻提亮，过渡平缓通透。柔焦边缘与细微均匀颗粒，完整光场铺满画面，保持宽阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块和生硬分割。",
+      "collectedAt": "2026-10-30"
+    },
+    {
+      "id": "openai-supporting-nonprofit-and-community-innovation",
+      "category": "model-launch-background",
+      "title": "蓝白宽光中的金色流线",
+      "src": "assets/inspiration-inbox/b16c2e569e24c622db934c7c0c2da1e0fc29d37b93fea3766e11623c9adda8d2.png",
+      "previewSrc": "assets/inspiration-previews/b16c2e569e24c622db934c7c0c2da1e0fc29d37b93fea3766e11623c9adda8d2.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/supporting-nonprofit-and-community-innovation/",
+      "reason": "浅蓝与冰白宽光沿弧线向下铺展，右上柔金光束融入白色亮面，底部蓝色轻微收深形成连续层次；仅参考底层渐变配色与光场，原图文字和标志保留。",
+      "tags": [
+        "浅蓝、冰白、柔金",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用浅蓝、冰白、柔金配色，浅蓝与冰白宽光沿弧线向下铺展，右上柔金光束融入白色亮面，底部蓝色轻微收深形成连续层次。柔焦边缘与细微均匀颗粒，完整光场铺满画面，保持宽阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块和生硬分割。",
+      "collectedAt": "2026-10-30"
+    },
+    {
+      "id": "openai-openai-anthropic-safety-evaluation",
+      "category": "model-launch-background",
+      "title": "薄荷绿与暖粉的柔弧分区",
+      "src": "assets/inspiration-inbox/0eefa8d456c8d418525f34f221f87a0252fb651240f5260b08a15640a61b81c3.png",
+      "previewSrc": "assets/inspiration-previews/0eefa8d456c8d418525f34f221f87a0252fb651240f5260b08a15640a61b81c3.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/openai-anthropic-safety-evaluation/",
+      "reason": "薄荷绿占据下半部并沿宽缓弧线向上舒展，上方暖粉与浅杏柔雾形成明亮留白，交界连续无硬边；仅参考底层渐变配色与光场，原图文字和标志保留。",
+      "tags": [
+        "薄荷绿、暖粉、浅杏",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用薄荷绿、暖粉、浅杏配色，薄荷绿占据下半部并沿宽缓弧线向上舒展，上方暖粉与浅杏柔雾形成明亮留白，交界连续无硬边。柔焦边缘与细微均匀颗粒，完整光场铺满画面，保持宽阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块和生硬分割。",
+      "collectedAt": "2026-10-30"
+    },
+    {
+      "id": "openai-helping-people-when-they-need-it-most",
+      "category": "model-launch-background",
+      "title": "青蓝上光与黄绿底光",
+      "src": "assets/inspiration-inbox/68a29d5a80d1099edbc8e0d467f9cfb0e70ad3b2a4e8ded51c806747656e157c.png",
+      "previewSrc": "assets/inspiration-previews/68a29d5a80d1099edbc8e0d467f9cfb0e70ad3b2a4e8ded51c806747656e157c.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/helping-people-when-they-need-it-most/",
+      "reason": "顶部青蓝柔光沿弧形缓缓下沉，中部黄绿光场向右下明黄亮区过渡，通幅微颗粒与宽阔低细节色面；仅参考底层渐变配色与光场，原图文字和标志保留。",
+      "tags": [
+        "青蓝、黄绿、明黄",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用青蓝、黄绿、明黄配色，顶部青蓝柔光沿弧形缓缓下沉，中部黄绿光场向右下明黄亮区过渡，通幅微颗粒与宽阔低细节色面。柔焦边缘与细微均匀颗粒，完整光场铺满画面，保持宽阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块和生硬分割。",
+      "collectedAt": "2026-10-30"
+    },
+    {
+      "id": "openai-introducing-gpt-5-for-developers",
+      "category": "model-launch-background",
+      "title": "蓝色光雾与粉橙侧光",
+      "src": "assets/inspiration-inbox/865b866638aa2de8884f8c0bff50c144847723ceca387ed5cb4ad94212667285.png",
+      "previewSrc": "assets/inspiration-previews/865b866638aa2de8884f8c0bff50c144847723ceca387ed5cb4ad94212667285.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/introducing-gpt-5-for-developers/",
+      "reason": "中部浅蓝竖向光雾连接底部大面积淡蓝留白，左右桃粉与浅橙柔光自然融入淡紫过渡，明暗舒缓；仅参考底层渐变配色与光场，原图文字和标志保留。",
+      "tags": [
+        "浅蓝、淡紫、桃粉、浅橙",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用浅蓝、淡紫、桃粉、浅橙配色，中部浅蓝竖向光雾连接底部大面积淡蓝留白，左右桃粉与浅橙柔光自然融入淡紫过渡，明暗舒缓。柔焦边缘与细微均匀颗粒，完整光场铺满画面，保持宽阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块和生硬分割。",
+      "collectedAt": "2026-10-30"
+    },
+    {
+      "id": "openai-expanding-on-sycophancy",
+      "category": "model-launch-background",
+      "title": "暖橙色面与奶白斜光",
+      "src": "assets/inspiration-inbox/a9abd47ffde9d2ea63c1243cbf0b318bb04ca0491185d017a3bf9c20c33e4698.png",
+      "previewSrc": "assets/inspiration-previews/a9abd47ffde9d2ea63c1243cbf0b318bb04ca0491185d017a3bf9c20c33e4698.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/expanding-on-sycophancy/",
+      "reason": "暖橙沿下半部宽缓铺开，奶白光带斜向上扬并融入左上浅杏与右上淡蓝，亮部留白开阔；仅参考底层渐变配色与光场，原图文字和标志保留。",
+      "tags": [
+        "暖橙、浅杏、奶白、淡蓝",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用暖橙、浅杏、奶白、淡蓝配色，暖橙沿下半部宽缓铺开，奶白光带斜向上扬并融入左上浅杏与右上淡蓝，亮部留白开阔。柔焦边缘与细微均匀颗粒，完整光场铺满画面，保持宽阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块和生硬分割。",
+      "collectedAt": "2026-10-30"
+    },
+    {
+      "id": "openai-optimizing-chatgpt",
+      "category": "model-launch-background",
+      "title": "蓝色旋流中的淡紫云带",
+      "src": "assets/inspiration-inbox/89bcd7945043f6f4a602659a3be553732883eaac3c45ef456ebf46bd5217a53f.png",
+      "previewSrc": "assets/inspiration-previews/89bcd7945043f6f4a602659a3be553732883eaac3c45ef456ebf46bd5217a53f.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/optimizing-chatgpt/",
+      "reason": "湖蓝色场中浮现横向舒展的淡紫柔雾，蓝色弧面在底部连贯旋转，宽阔柔边与轻微颗粒形成流动层次；仅参考底层渐变配色与光场，原图文字和标志保留。",
+      "tags": [
+        "天蓝、湖蓝、淡紫",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用天蓝、湖蓝、淡紫配色，湖蓝色场中浮现横向舒展的淡紫柔雾，蓝色弧面在底部连贯旋转，宽阔柔边与轻微颗粒形成流动层次。柔焦边缘与细微均匀颗粒，完整光场铺满画面，保持宽阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块和生硬分割。",
+      "collectedAt": "2026-10-30"
+    },
+    {
+      "id": "openai-introducing-stargate-norway",
+      "category": "model-launch-background",
+      "title": "浅紫幕光与淡蓝留白",
+      "src": "assets/inspiration-inbox/476db980fdc2cc19075deb9227b9ba27cb51d4b6f4bc8dde4c17354b9366fd5a.png",
+      "previewSrc": "assets/inspiration-previews/476db980fdc2cc19075deb9227b9ba27cb51d4b6f4bc8dde4c17354b9366fd5a.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/introducing-stargate-norway/",
+      "reason": "浅紫幕光从顶部向中央缓慢垂落，左上淡粉与底部淡蓝平缓交融，中央亮度柔和且细节稀疏；仅参考底层渐变配色与光场，原图文字和标志保留。",
+      "tags": [
+        "浅紫、淡粉、淡蓝",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用浅紫、淡粉、淡蓝配色，浅紫幕光从顶部向中央缓慢垂落，左上淡粉与底部淡蓝平缓交融，中央亮度柔和且细节稀疏。柔焦边缘与细微均匀颗粒，完整光场铺满画面，保持宽阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块和生硬分割。",
+      "collectedAt": "2026-10-30"
+    },
+    {
+      "id": "openai-new-economic-analysis",
+      "category": "model-launch-background",
+      "title": "青绿光场中的宽缓亮带",
+      "src": "assets/inspiration-inbox/3415511698271034884c3ef8715cf24aecfc71a082ab938812e4c5b8193fd544.png",
+      "previewSrc": "assets/inspiration-previews/3415511698271034884c3ef8715cf24aecfc71a082ab938812e4c5b8193fd544.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/global-affairs/new-economic-analysis/",
+      "reason": "薄荷绿宽亮带斜向穿过画面，右上湖绿轻轻收深，左下淡青低细节色面与中央柔光连续融合；仅参考底层渐变配色与光场，原图文字和标志保留。",
+      "tags": [
+        "薄荷绿、湖绿、淡青",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用薄荷绿、湖绿、淡青配色，薄荷绿宽亮带斜向穿过画面，右上湖绿轻轻收深，左下淡青低细节色面与中央柔光连续融合。柔焦边缘与细微均匀颗粒，完整光场铺满画面，保持宽阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块和生硬分割。",
+      "collectedAt": "2026-10-30"
+    },
+    {
+      "id": "openai-openai-partners-with-schibsted-media-group",
+      "category": "model-launch-background",
+      "title": "冰蓝光幕的纵向舒展",
+      "src": "assets/inspiration-inbox/1de7d6f9a27c02e5ee61c6a1c065d452b1c3e3128a8dde130c5f2443b41a581f.png",
+      "previewSrc": "assets/inspiration-previews/1de7d6f9a27c02e5ee61c6a1c065d452b1c3e3128a8dde130c5f2443b41a581f.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/openai-partners-with-schibsted-media-group/",
+      "reason": "青白宽光由左侧纵向进入，在右下转成轻柔弧面，天蓝色场保持明亮清透与大面积留白；仅参考底层渐变配色与光场，原图文字和标志保留。",
+      "tags": [
+        "冰蓝、青白、天蓝",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用冰蓝、青白、天蓝配色，青白宽光由左侧纵向进入，在右下转成轻柔弧面，天蓝色场保持明亮清透与大面积留白。柔焦边缘与细微均匀颗粒，完整光场铺满画面，保持宽阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块和生硬分割。",
+      "collectedAt": "2026-10-30"
+    },
+    {
+      "id": "openai-nonprofit-commission-report",
+      "category": "model-launch-background",
+      "title": "天蓝弧面中的冰白侧光",
+      "src": "assets/inspiration-inbox/3a5e7bf7cff3100ad5e841ff45a7765cb77e4e7a68b35dc8d64ae46cc12d1422.png",
+      "previewSrc": "assets/inspiration-previews/3a5e7bf7cff3100ad5e841ff45a7765cb77e4e7a68b35dc8d64ae46cc12d1422.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/nonprofit-commission-report/",
+      "reason": "天蓝宽阔弧面由左下斜向右上舒展，冰白光在上方与右下边缘自然融入，中心色面连续而低细节；仅参考底层渐变配色与光场，原图文字和标志保留。",
+      "tags": [
+        "天蓝、湖蓝、冰白",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用天蓝、湖蓝、冰白配色，天蓝宽阔弧面由左下斜向右上舒展，冰白光在上方与右下边缘自然融入，中心色面连续而低细节。柔焦边缘与细微均匀颗粒，完整光场铺满画面，保持宽阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块和生硬分割。",
+      "collectedAt": "2026-10-30"
+    },
+    {
+      "id": "openai-openais-australia-economic-blueprint",
+      "category": "model-launch-background",
+      "title": "青白光幕与浅紫底光",
+      "src": "assets/inspiration-inbox/ad88d85925b77775dfe62ac67e697d1180458d43a73b45edefec1ba43a8ebcce.png",
+      "previewSrc": "assets/inspiration-previews/ad88d85925b77775dfe62ac67e697d1180458d43a73b45edefec1ba43a8ebcce.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/global-affairs/openais-australia-economic-blueprint/",
+      "reason": "青白宽光从中部向上舒展，左侧青蓝与底部浅紫沿弧线柔和过渡，右侧明亮色面保留通透留白；仅参考底层渐变配色与光场，原图文字和标志保留。",
+      "tags": [
+        "青蓝、青白、浅紫",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用青蓝、青白、浅紫配色，青白宽光从中部向上舒展，左侧青蓝与底部浅紫沿弧线柔和过渡，右侧明亮色面保留通透留白。柔焦边缘与细微均匀颗粒，完整光场铺满画面，保持宽阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块和生硬分割。",
+      "collectedAt": "2026-10-30"
+    },
+    {
+      "id": "openai-preparing-for-future-ai-capabilities-in-biology",
+      "category": "model-launch-background",
+      "title": "清透青蓝中的浅绿光雾",
+      "src": "assets/inspiration-inbox/b2b4e97b06cce7ab6e7b05017ed12a95ba456e42bb8bef8b77224d62aac36cf7.png",
+      "previewSrc": "assets/inspiration-previews/b2b4e97b06cce7ab6e7b05017ed12a95ba456e42bb8bef8b77224d62aac36cf7.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/preparing-for-future-ai-capabilities-in-biology/",
+      "reason": "青白云雾在青蓝底色中缓慢铺开，浅绿亮面从底部向中央柔和扩散，边缘柔焦且无硬分割；仅参考底层渐变配色与光场，原图文字和标志保留。",
+      "tags": [
+        "天青、青白、浅绿",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用天青、青白、浅绿配色，青白云雾在青蓝底色中缓慢铺开，浅绿亮面从底部向中央柔和扩散，边缘柔焦且无硬分割。柔焦边缘与细微均匀颗粒，完整光场铺满画面，保持宽阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块和生硬分割。",
+      "collectedAt": "2026-10-30"
+    },
+    {
+      "id": "openai-mattels-iconic-brands",
+      "category": "model-launch-background",
+      "title": "橙粉光场与淡紫曲线",
+      "src": "assets/inspiration-inbox/fc1bfd9dfeb90b5462705f0cd8ff2cb3b431d518be33b8cf1624cfadca3dc3ab.png",
+      "previewSrc": "assets/inspiration-previews/fc1bfd9dfeb90b5462705f0cd8ff2cb3b431d518be33b8cf1624cfadca3dc3ab.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/mattels-iconic-brands/",
+      "reason": "橙色光雾沿中央弧线向右下舒展，桃粉与淡紫在两侧交融，底部浅蓝形成低细节缓冲留白；仅参考底层渐变配色与光场，原图文字和标志保留。",
+      "tags": [
+        "橙色、桃粉、淡紫、天蓝",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用橙色、桃粉、淡紫、天蓝配色，橙色光雾沿中央弧线向右下舒展，桃粉与淡紫在两侧交融，底部浅蓝形成低细节缓冲留白。柔焦边缘与细微均匀颗粒，完整光场铺满画面，保持宽阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块和生硬分割。",
+      "collectedAt": "2026-10-30"
+    },
+    {
+      "id": "openai-scaling-coordinated-vulnerability-disclosure",
+      "category": "model-launch-background",
+      "title": "浅青宽光与奶黄斜面",
+      "src": "assets/inspiration-inbox/e3ae9dc37251e902456035a5e070dcb56d0ead0f8a90b05781ab586c02d0931d.png",
+      "previewSrc": "assets/inspiration-previews/e3ae9dc37251e902456035a5e070dcb56d0ead0f8a90b05781ab586c02d0931d.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/scaling-coordinated-vulnerability-disclosure/",
+      "reason": "两束宽阔浅青柔光沿斜向平行舒展，湖蓝色面从两侧托起亮部，右上与左下奶黄暖光形成小面积呼应；仅参考底层渐变配色与光场，原图文字和标志保留。",
+      "tags": [
+        "浅青、湖蓝、奶黄",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用浅青、湖蓝、奶黄配色，两束宽阔浅青柔光沿斜向平行舒展，湖蓝色面从两侧托起亮部，右上与左下奶黄暖光形成小面积呼应。柔焦边缘与细微均匀颗粒，完整光场铺满画面，保持宽阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块和生硬分割。",
+      "collectedAt": "2026-10-30"
+    },
+    {
+      "id": "openai-introducing-stargate-uae",
+      "category": "model-launch-background",
+      "title": "青蓝尖峰光幕的柔和舒展",
+      "src": "assets/inspiration-inbox/b6125a72c1af48475938c90c414b883719492a25199e33ab8598285d83ddda6b.png",
+      "previewSrc": "assets/inspiration-previews/b6125a72c1af48475938c90c414b883719492a25199e33ab8598285d83ddda6b.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/introducing-stargate-uae/",
+      "reason": "湖蓝光幕在中部向上舒展成宽缓尖峰，薄荷青与青白亮部融入两侧，底部留白明亮并保持连续柔焦纹理；仅参考底层渐变配色与光场，原图文字和标志保留。",
+      "tags": [
+        "青白、湖蓝、薄荷青",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用青白、湖蓝、薄荷青配色，湖蓝光幕在中部向上舒展成宽缓尖峰，薄荷青与青白亮部融入两侧，底部留白明亮并保持连续柔焦纹理。柔焦边缘与细微均匀颗粒，完整光场铺满画面，保持宽阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块和生硬分割。",
+      "collectedAt": "2026-10-30"
+    },
+    {
+      "id": "openai-leadership-expansion-with-fidji-simo",
+      "category": "model-launch-background",
+      "title": "紫蓝弧光与浅色留白",
+      "src": "assets/inspiration-inbox/c8b768c751d730818b82706301a264858e861470823db84b47946f1a14f9743b.png",
+      "previewSrc": "assets/inspiration-previews/c8b768c751d730818b82706301a264858e861470823db84b47946f1a14f9743b.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/leadership-expansion-with-fidji-simo/",
+      "reason": "钴蓝宽弧由左下斜向上扬，右侧浅紫柔面保留大片明亮低细节留白，底部冰蓝与弧光连续融合；仅参考底层渐变配色与光场，原图文字和标志保留。",
+      "tags": [
+        "钴蓝、浅紫、冰蓝",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用钴蓝、浅紫、冰蓝配色，钴蓝宽弧由左下斜向上扬，右侧浅紫柔面保留大片明亮低细节留白，底部冰蓝与弧光连续融合。柔焦边缘与细微均匀颗粒，完整光场铺满画面，保持宽阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块和生硬分割。",
+      "collectedAt": "2026-10-30"
+    },
+    {
+      "id": "openai-introducing-data-residency-in-asia",
+      "category": "model-launch-background",
+      "title": "淡粉云带与天蓝间隙",
+      "src": "assets/inspiration-inbox/12011d97786065b6c27dcc8d685e7bd9018525dc36b2259e14fc2a166b20e7d8.png",
+      "previewSrc": "assets/inspiration-previews/12011d97786065b6c27dcc8d685e7bd9018525dc36b2259e14fc2a166b20e7d8.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/introducing-data-residency-in-asia/",
+      "reason": "浅粉宽云带横向舒展在天蓝色场之间，右下浅紫雾面自然融合，整体通透、细微颗粒且没有生硬分割；仅参考底层渐变配色与光场，原图文字和标志保留。",
+      "tags": [
+        "天蓝、浅粉、浅紫",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用天蓝、浅粉、浅紫配色，浅粉宽云带横向舒展在天蓝色场之间，右下浅紫雾面自然融合，整体通透、细微颗粒且没有生硬分割。柔焦边缘与细微均匀颗粒，完整光场铺满画面，保持宽阔低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块和生硬分割。",
+      "collectedAt": "2026-10-30"
+    },
+    {
+      "id": "pinterest-1759287346831683",
+      "category": "character-action",
+      "title": "单腿抬高扶踝的侧向平衡",
+      "src": "assets/inspiration-inbox/c4087b07c3224a3c85babcd7ba2adae0f474abfcffcb053385aae77ce34c6d6a.png",
+      "previewSrc": "assets/inspiration-previews/c4087b07c3224a3c85babcd7ba2adae0f474abfcffcb053385aae77ce34c6d6a.webp",
+      "source": "Pinterest",
+      "sourceUrl": "https://www.pinterest.com/pin/1759287346831683/",
+      "reason": "抬腿、扶踝与站立腿的关系完整清楚，椅子支点与身体重心形成可读的侧向平衡构图。",
+      "tags": [
+        "单腿抬高",
+        "扶踝平衡"
+      ],
+      "prompt": "时尚人物全身摄影，模特单腿站立，另一条腿屈膝向画面左侧横向抬高，脚搭在椅背上，同侧手扶住脚踝，另一臂自然下垂，身体保持稳定侧向平衡。正面平视机位，全身竖幅构图，人物偏右、简洁金属椅偏左；完整呈现头部、双臂、手指、膝部和双脚，画面上下均留边距，四肢比例真实。干净浅灰无缝影棚，柔和自然光、轻微落地阴影。无文字、无标志，无多余人物。",
+      "collectedAt": "2026-10-30"
+    },
+    {
+      "id": "openai-how-we-detect-frontier-model-misalignment",
+      "category": "model-launch-background",
+      "title": "暖黄柔光与浅橙雾面",
+      "src": "assets/inspiration-inbox/d6caf9ac2866fde32b5bb5ad0cc109b8aa9533d663d8722f537fee25b9e52380.png",
+      "previewSrc": "assets/inspiration-previews/d6caf9ac2866fde32b5bb5ad0cc109b8aa9533d663d8722f537fee25b9e52380.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/how-we-detect-frontier-model-misalignment/",
+      "reason": "暖黄色光场铺满全幅，顶部金黄向右下浅橙自然扩散，底边薄层桃粉形成低对比过渡，均匀细微颗粒，中央宽阔留白；原参考图中的标志或标题允许保留，只参考底层渐变。",
+      "tags": [
+        "暖黄、金黄、浅橙、桃粉",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用暖黄、金黄、浅橙、桃粉配色，暖黄色光场铺满全幅，顶部金黄向右下浅橙自然扩散，底边薄层桃粉形成低对比过渡，均匀细微颗粒，中央宽阔留白。自然柔焦光场铺满完整画布，宽阔低细节文案留白，均匀细微颗粒，无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块与生硬边界。",
+      "collectedAt": "2026-11-02"
+    },
+    {
+      "id": "openai-chatgpt-agent-system-card",
+      "category": "model-launch-background",
+      "title": "天蓝柔带中的青白弧光",
+      "src": "assets/inspiration-inbox/05a24b1b189a71db739685ffc3ed412e2f2063fe3097f1f01898766f8a321b12.png",
+      "previewSrc": "assets/inspiration-previews/05a24b1b189a71db739685ffc3ed412e2f2063fe3097f1f01898766f8a321b12.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/chatgpt-agent-system-card/",
+      "reason": "浅蓝色场铺满全幅，青白宽弧从左上向右下舒展，底部与右上青蓝略微收深，边缘柔焦并保留中央低细节亮面；原参考图中的标志或标题允许保留，只参考底层渐变。",
+      "tags": [
+        "天蓝、青蓝、冰白、少量淡紫",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用天蓝、青蓝、冰白、少量淡紫配色，浅蓝色场铺满全幅，青白宽弧从左上向右下舒展，底部与右上青蓝略微收深，边缘柔焦并保留中央低细节亮面。自然柔焦光场铺满完整画布，宽阔低细节文案留白，均匀细微颗粒，无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块与生硬边界。",
+      "collectedAt": "2026-11-02"
+    },
+    {
+      "id": "openai-o3-o4-mini-system-card-addendum-operator-o3",
+      "category": "model-launch-background",
+      "title": "钴蓝斜光与冰蓝色场",
+      "src": "assets/inspiration-inbox/45d28f78e1476b1c5731c789b95af2cf590ee6bc82911ae6faa1a8e0759888e1.png",
+      "previewSrc": "assets/inspiration-previews/45d28f78e1476b1c5731c789b95af2cf590ee6bc82911ae6faa1a8e0759888e1.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/o3-o4-mini-system-card-addendum-operator-o3/",
+      "reason": "钴蓝宽缓斜带由左下延伸到右上，两侧冰蓝亮面自然融入，色彩清晰且无锐利分割，中央留白宽阔；原参考图中的标志或标题允许保留，只参考底层渐变。",
+      "tags": [
+        "钴蓝、宝蓝、冰蓝",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用钴蓝、宝蓝、冰蓝配色，钴蓝宽缓斜带由左下延伸到右上，两侧冰蓝亮面自然融入，色彩清晰且无锐利分割，中央留白宽阔。自然柔焦光场铺满完整画布，宽阔低细节文案留白，均匀细微颗粒，无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块与生硬边界。",
+      "collectedAt": "2026-11-02"
+    },
+    {
+      "id": "openai-o3-o4-mini-system-card",
+      "category": "model-launch-background",
+      "title": "明黄与雾蓝的柔焦交融",
+      "src": "assets/inspiration-inbox/ffd4168a2ba7c6e217645a5a98bec6a3a932f1bcbe18d9fe1abab29addb0eae2.png",
+      "previewSrc": "assets/inspiration-previews/ffd4168a2ba7c6e217645a5a98bec6a3a932f1bcbe18d9fe1abab29addb0eae2.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/o3-o4-mini-system-card/",
+      "reason": "明黄色从左侧和右下向中心舒展，雾蓝宽阔色面在上半部与右侧交汇，柔焦边界、细微颗粒与大面积明亮留白；原参考图中的标志或标题允许保留，只参考底层渐变。",
+      "tags": [
+        "明黄、奶黄、浅蓝、冰蓝",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用明黄、奶黄、浅蓝、冰蓝配色，明黄色从左侧和右下向中心舒展，雾蓝宽阔色面在上半部与右侧交汇，柔焦边界、细微颗粒与大面积明亮留白。自然柔焦光场铺满完整画布，宽阔低细节文案留白，均匀细微颗粒，无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块与生硬边界。",
+      "collectedAt": "2026-11-02"
+    },
+    {
+      "id": "openai-gpt-4-1",
+      "category": "model-launch-background",
+      "title": "青蓝旋流与浅绿侧光",
+      "src": "assets/inspiration-inbox/12de2d25ab0bc31039183ca37601c77c282848bacba3875867aaae6effe19f92.png",
+      "previewSrc": "assets/inspiration-previews/12de2d25ab0bc31039183ca37601c77c282848bacba3875867aaae6effe19f92.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/gpt-4-1/",
+      "reason": "青蓝弧形光场围绕中央向右侧薄荷绿缓慢扩散，左侧蓝色略深，右侧浅黄低对比提亮，保持连贯低细节色面；原参考图中的标志或标题允许保留，只参考底层渐变。",
+      "tags": [
+        "青蓝、天青、薄荷绿、浅黄",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用青蓝、天青、薄荷绿、浅黄配色，青蓝弧形光场围绕中央向右侧薄荷绿缓慢扩散，左侧蓝色略深，右侧浅黄低对比提亮，保持连贯低细节色面。自然柔焦光场铺满完整画布，宽阔低细节文案留白，均匀细微颗粒，无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块与生硬边界。",
+      "collectedAt": "2026-11-02"
+    },
+    {
+      "id": "openai-nonprofit-commission-guidance",
+      "category": "model-launch-background",
+      "title": "蓝紫弧面中的青白光雾",
+      "src": "assets/inspiration-inbox/4ecf3425af6e3ee163093ec64bffc99d74b3ad0ef365926e89213a36d67b476d.png",
+      "previewSrc": "assets/inspiration-previews/4ecf3425af6e3ee163093ec64bffc99d74b3ad0ef365926e89213a36d67b476d.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/nonprofit-commission-guidance/",
+      "reason": "浅紫宽阔雾面从右上向左下流动，青白柔光沿宽弧自然展开，左下天蓝提亮，保持清透明暗与细微柔焦纹理；原参考图中的标志或标题允许保留，只参考底层渐变。",
+      "tags": [
+        "天蓝、浅紫、青白",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用天蓝、浅紫、青白配色，浅紫宽阔雾面从右上向左下流动，青白柔光沿宽弧自然展开，左下天蓝提亮，保持清透明暗与细微柔焦纹理。自然柔焦光场铺满完整画布，宽阔低细节文案留白，均匀细微颗粒，无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块与生硬边界。",
+      "collectedAt": "2026-11-02"
+    },
+    {
+      "id": "openai-march-funding-updates",
+      "category": "model-launch-background",
+      "title": "暖橙旋光与淡紫侧雾",
+      "src": "assets/inspiration-inbox/8acf333a40b7f24a4f2e30e4a1363c7469f6b293b5974c029f5c588014b3b9ac.png",
+      "previewSrc": "assets/inspiration-previews/8acf333a40b7f24a4f2e30e4a1363c7469f6b293b5974c029f5c588014b3b9ac.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/march-funding-updates/",
+      "reason": "暖橙宽光面沿右下弧线舒展，奶白亮带从上方自然融入浅杏色场，左上淡紫柔雾呼应，均匀颗粒且中央宽阔留白；原参考图中的标志或标题允许保留，只参考底层渐变。",
+      "tags": [
+        "暖橙、浅杏、淡紫、奶白",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用暖橙、浅杏、淡紫、奶白配色，暖橙宽光面沿右下弧线舒展，奶白亮带从上方自然融入浅杏色场，左上淡紫柔雾呼应，均匀颗粒且中央宽阔留白。自然柔焦光场铺满完整画布，宽阔低细节文案留白，均匀细微颗粒，无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块与生硬边界。",
+      "collectedAt": "2026-11-02"
+    },
+    {
+      "id": "openai-gpt-4o-image-generation-system-card-addendum",
+      "category": "model-launch-background",
+      "title": "浅青雾面与柔黄云光",
+      "src": "assets/inspiration-inbox/ea5e16b381e7282c10edb44364241c821c9366ae230214f2436928aa287acc8d.png",
+      "previewSrc": "assets/inspiration-previews/ea5e16b381e7282c10edb44364241c821c9366ae230214f2436928aa287acc8d.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/gpt-4o-image-generation-system-card-addendum/",
+      "reason": "浅青色场中青白与奶黄柔雾缓慢交融，中央明亮低细节区域宽阔，四角色彩自然铺开且无硬边；原参考图中的标志或标题允许保留，只参考底层渐变。",
+      "tags": [
+        "浅青、淡蓝、青白、奶黄",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用浅青、淡蓝、青白、奶黄配色，浅青色场中青白与奶黄柔雾缓慢交融，中央明亮低细节区域宽阔，四角色彩自然铺开且无硬边。自然柔焦光场铺满完整画布，宽阔低细节文案留白，均匀细微颗粒，无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块与生硬边界。",
+      "collectedAt": "2026-11-02"
+    },
+    {
+      "id": "openai-new-tools-for-building-agents",
+      "category": "model-launch-background",
+      "title": "青蓝纵向流光与冰白弧面",
+      "src": "assets/inspiration-inbox/931f1d7a8ec624e09f656d6dc0ad689fd34ebf626dbce63aac567a3cdabf33d5.png",
+      "previewSrc": "assets/inspiration-previews/931f1d7a8ec624e09f656d6dc0ad689fd34ebf626dbce63aac567a3cdabf33d5.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/new-tools-for-building-agents/",
+      "reason": "冰白宽缓光面沿纵向弧线在青蓝底色上舒展，细密丝状纹理随弧面延伸，顶部浅青提亮，中心保持明亮留白；原参考图中的标志或标题允许保留，只参考底层渐变。",
+      "tags": [
+        "青蓝、冰白、天蓝",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用青蓝、冰白、天蓝配色，冰白宽缓光面沿纵向弧线在青蓝底色上舒展，细密丝状纹理随弧面延伸，顶部浅青提亮，中心保持明亮留白。自然柔焦光场铺满完整画布，宽阔低细节文案留白，均匀细微颗粒，无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块与生硬边界。",
+      "collectedAt": "2026-11-02"
+    },
+    {
+      "id": "openai-deep-research-system-card",
+      "category": "model-launch-background",
+      "title": "蓝色弧面与淡紫侧光",
+      "src": "assets/inspiration-inbox/158bdd7cc24153158dd9ffd66dbff9c14fcce9cb47fe83d27c7d2f2d4a519fd3.png",
+      "previewSrc": "assets/inspiration-previews/158bdd7cc24153158dd9ffd66dbff9c14fcce9cb47fe83d27c7d2f2d4a519fd3.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/deep-research-system-card/",
+      "reason": "天蓝宽阔弧面向左下舒展，右上淡粉浅紫侧光融入中央湖蓝，底部冰蓝亮面连续过渡并保留文案留白；原参考图中的标志或标题允许保留，只参考底层渐变。",
+      "tags": [
+        "天蓝、湖蓝、浅紫、淡粉",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用天蓝、湖蓝、浅紫、淡粉配色，天蓝宽阔弧面向左下舒展，右上淡粉浅紫侧光融入中央湖蓝，底部冰蓝亮面连续过渡并保留文案留白。自然柔焦光场铺满完整画布，宽阔低细节文案留白，均匀细微颗粒，无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块与生硬边界。",
+      "collectedAt": "2026-11-02"
+    },
+    {
+      "id": "openai-openai-and-guardian-media-group-launch-content-partnership",
+      "category": "model-launch-background",
+      "title": "青蓝云光与宽阔白雾",
+      "src": "assets/inspiration-inbox/890837180c520b5c5497d86e91333949fda8a8b5b3c40ea7a44da1f4eed12f27.png",
+      "previewSrc": "assets/inspiration-previews/890837180c520b5c5497d86e91333949fda8a8b5b3c40ea7a44da1f4eed12f27.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/openai-and-guardian-media-group-launch-content-partnership/",
+      "reason": "浅蓝连续色场中冰白雾带沿右上至左下斜向舒展，青蓝弧光从两侧托起亮部，中央低细节留白开阔；原参考图中的标志或标题允许保留，只参考底层渐变。",
+      "tags": [
+        "天青、浅蓝、冰白",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用天青、浅蓝、冰白配色，浅蓝连续色场中冰白雾带沿右上至左下斜向舒展，青蓝弧光从两侧托起亮部，中央低细节留白开阔。自然柔焦光场铺满完整画布，宽阔低细节文案留白，均匀细微颗粒，无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块与生硬边界。",
+      "collectedAt": "2026-11-02"
+    },
+    {
+      "id": "openai-helping-websites-express-ai-training-preferences",
+      "category": "model-launch-background",
+      "title": "明黄上光与翠绿柔弧",
+      "src": "assets/inspiration-inbox/c586e923e567454296f18ceb9534017fefb9933aa7d817aca075c167fc7811d2.png",
+      "previewSrc": "assets/inspiration-previews/c586e923e567454296f18ceb9534017fefb9933aa7d817aca075c167fc7811d2.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/helping-websites-express-ai-training-preferences/",
+      "reason": "明黄宽阔光场从顶部向下扩散，翠绿柔弧在下半部向右上舒展，左侧浅黄过渡自然，明亮且留白开阔",
+      "tags": [
+        "明黄、浅黄、翠绿、黄绿",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用明黄、浅黄、翠绿、黄绿配色，明黄宽阔光场从顶部向下扩散，翠绿柔弧在下半部向右上舒展，左侧浅黄过渡自然，明亮且留白开阔。细微均匀颗粒、宽缓柔焦过渡，完整光场铺满画面，中央保留宽阔低细节文案留白。无文字、无标志、无人物、无具象物体、无界面、无图表，避免暗块和生硬分割。",
+      "collectedAt": "2026-11-02"
+    },
+    {
+      "id": "openai-community-safety-report-and-new-protections-for-teens",
+      "category": "model-launch-background",
+      "title": "明黄光场与浅绿斜带",
+      "src": "assets/inspiration-inbox/a8fbaef375e91cf3b7a8bfa286f6b62a8ffb2780b02ee694a127335a0a9a88fb.png",
+      "previewSrc": "assets/inspiration-previews/a8fbaef375e91cf3b7a8bfa286f6b62a8ffb2780b02ee694a127335a0a9a88fb.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/community-safety-report-and-new-protections-for-teens/",
+      "reason": "明黄色在左上与底部铺开，浅绿柔带从右上斜向左下缓慢延伸，中部黄绿色场自然融合，色彩明亮且低细节留白宽阔",
+      "tags": [
+        "明黄、浅黄、翠绿、黄绿",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用明黄、浅黄、翠绿、黄绿配色，明黄色在左上与底部铺开，浅绿柔带从右上斜向左下缓慢延伸，中部黄绿色场自然融合，色彩明亮且低细节留白宽阔。细微均匀颗粒、宽缓柔焦过渡，完整光场铺满画面，中央保留宽阔低细节文案留白。无文字、无标志、无人物、无具象物体、无界面、无图表，避免暗块和生硬分割。",
+      "collectedAt": "2026-11-02"
+    },
+    {
+      "id": "openai-grid-protectors-program",
+      "category": "model-launch-background",
+      "title": "暖橙光心与浅粉雾边",
+      "src": "assets/inspiration-inbox/a52a0080570c62f224640b5f3ef7d51e0a723b21275420e7289d9b6c8f16cdf8.png",
+      "previewSrc": "assets/inspiration-previews/a52a0080570c62f224640b5f3ef7d51e0a723b21275420e7289d9b6c8f16cdf8.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/grid-protectors-program/",
+      "reason": "暖橙光心铺满中央与下半部，顶部浅粉雾面缓慢向下交融，右侧珊瑚橙形成宽阔低细节色场，均匀细微颗粒与柔焦边缘",
+      "tags": [
+        "暖橙、珊瑚橙、浅粉",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用暖橙、珊瑚橙、浅粉配色，暖橙光心铺满中央与下半部，顶部浅粉雾面缓慢向下交融，右侧珊瑚橙形成宽阔低细节色场，均匀细微颗粒与柔焦边缘。保持完整色场、自然宽缓过渡和均匀细微颗粒，中央保留可排文案的低细节明亮留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块与硬边分割。",
+      "collectedAt": "2026-11-03"
+    },
+    {
+      "id": "openai-preparing-our-next-security-sprint-to-harden-openai",
+      "category": "model-launch-background",
+      "title": "奶黄斜光与桃粉柔面",
+      "src": "assets/inspiration-inbox/57c3ac76d32cec16aa285d4096b463b30c75378e741894c70ca39a658601d79a.png",
+      "previewSrc": "assets/inspiration-previews/57c3ac76d32cec16aa285d4096b463b30c75378e741894c70ca39a658601d79a.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai/",
+      "reason": "奶黄宽光从左上斜向右下舒展，右侧大面积桃粉柔面与浅杏连续融合，底部柔白亮带自然呼应，保留清透留白",
+      "tags": [
+        "奶黄、浅杏、桃粉",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用奶黄、浅杏、桃粉配色，奶黄宽光从左上斜向右下舒展，右侧大面积桃粉柔面与浅杏连续融合，底部柔白亮带自然呼应，保留清透留白。保持完整色场、自然宽缓过渡和均匀细微颗粒，中央保留可排文案的低细节明亮留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块与硬边分割。",
+      "collectedAt": "2026-11-03"
+    },
+    {
+      "id": "openai-rewarding-defenders-with-bigger-bug-bounties",
+      "category": "model-launch-background",
+      "title": "暖橙弧带与浅紫侧光",
+      "src": "assets/inspiration-inbox/6188a116a65a17c1249af8f213999d5454d5cda1f5e74477b7616450368ce164.png",
+      "previewSrc": "assets/inspiration-previews/6188a116a65a17c1249af8f213999d5454d5cda1f5e74477b7616450368ce164.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties/",
+      "reason": "暖橙宽带从左下向上弯曲，浅杏亮带沿弧线自然上扬，右侧浅紫与桃粉雾面连续交融，细节克制而留白宽阔",
+      "tags": [
+        "暖橙、浅杏、桃粉、浅紫",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用暖橙、浅杏、桃粉、浅紫配色，暖橙宽带从左下向上弯曲，浅杏亮带沿弧线自然上扬，右侧浅紫与桃粉雾面连续交融，细节克制而留白宽阔。保持完整色场、自然宽缓过渡和均匀细微颗粒，中央保留可排文案的低细节明亮留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块与硬边分割。",
+      "collectedAt": "2026-11-03"
+    },
+    {
+      "id": "openai-dan-driscoll-joins-openai",
+      "category": "model-launch-background",
+      "title": "浅粉紫云雾的轻柔交融",
+      "src": "assets/inspiration-inbox/4976f37728f6f0ee26eda211f667d08ad97c426ac8e5338a6a2b6423dd21ca2f.png",
+      "previewSrc": "assets/inspiration-previews/4976f37728f6f0ee26eda211f667d08ad97c426ac8e5338a6a2b6423dd21ca2f.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/dan-driscoll-joins-openai/",
+      "reason": "浅粉光雾从左上缓慢融入中部淡紫色场，右侧薰衣草紫略微收深，宽阔低细节柔焦云面铺满全幅，色彩清透明暗平缓",
+      "tags": [
+        "浅粉、淡紫、薰衣草紫",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用浅粉、淡紫、薰衣草紫配色，浅粉光雾从左上缓慢融入中部淡紫色场，右侧薰衣草紫略微收深，宽阔低细节柔焦云面铺满全幅，色彩清透明暗平缓。保持完整色场、自然宽缓过渡和均匀细微颗粒，中央保留可排文案的低细节明亮留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块与硬边分割。",
+      "collectedAt": "2026-11-03"
+    },
+    {
+      "id": "openai-introducing-operator",
+      "category": "model-launch-background",
+      "title": "蓝白宽光的纵向舒展",
+      "src": "assets/inspiration-inbox/2be750456d6398180b32cbae4ba4c9ffa1e833dee88408a9a73c5bfffae3e13b.png",
+      "previewSrc": "assets/inspiration-previews/2be750456d6398180b32cbae4ba4c9ffa1e833dee88408a9a73c5bfffae3e13b.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/introducing-operator/",
+      "reason": "冰白宽光从上方沿纵向缓缓铺开，左右钴蓝向浅蓝自然交融，底部宽缓蓝色弧面保持连续柔焦与低细节留白；保留原图标题标志，只参考底层渐变。",
+      "tags": [
+        "钴蓝、浅蓝、冰白",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用钴蓝、浅蓝、冰白配色，冰白宽光从上方沿纵向缓缓铺开，左右钴蓝向浅蓝自然交融，底部宽缓蓝色弧面保持连续柔焦与低细节留白。完整柔焦光场铺满画布，均匀细微颗粒、自然宽缓过渡，中央低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免硬边、灰脏暗块。",
+      "collectedAt": "2026-11-03"
+    },
+    {
+      "id": "openai-operator-system-card",
+      "category": "model-launch-background",
+      "title": "天蓝斜带与冰白柔光",
+      "src": "assets/inspiration-inbox/a4ac95ace7f1780e4c1b684ff82ed324caaca9673aa3b241730bbdf458913a26.png",
+      "previewSrc": "assets/inspiration-previews/a4ac95ace7f1780e4c1b684ff82ed324caaca9673aa3b241730bbdf458913a26.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/operator-system-card/",
+      "reason": "天蓝宽斜带从左下向右上舒展，冰白亮面在上半部自然融入，左右湖蓝轻轻收深，宽阔色场明亮通透；保留原图标题标志，只参考底层渐变。",
+      "tags": [
+        "天蓝、湖蓝、冰白",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用天蓝、湖蓝、冰白配色，天蓝宽斜带从左下向右上舒展，冰白亮面在上半部自然融入，左右湖蓝轻轻收深，宽阔色场明亮通透。完整柔焦光场铺满画布，均匀细微颗粒、自然宽缓过渡，中央低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免硬边、灰脏暗块。",
+      "collectedAt": "2026-11-03"
+    },
+    {
+      "id": "openai-elon-musk-wanted-an-openai-for-profit",
+      "category": "model-launch-background",
+      "title": "青蓝流光与柔白羽状雾",
+      "src": "assets/inspiration-inbox/c573a49a6d57798117c396172b4fd0f3e5c8e92d82250a8e4165458cc1a98e2e.png",
+      "previewSrc": "assets/inspiration-previews/c573a49a6d57798117c396172b4fd0f3e5c8e92d82250a8e4165458cc1a98e2e.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/elon-musk-wanted-an-openai-for-profit/",
+      "reason": "柔白羽状光雾从下方中央向右上舒展，浅蓝亮区在左侧平缓铺开，青蓝色场连续环绕，边缘柔和而中央留白充足；保留原图标题标志，只参考底层渐变。",
+      "tags": [
+        "青蓝、浅蓝、青白",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用青蓝、浅蓝、青白配色，柔白羽状光雾从下方中央向右上舒展，浅蓝亮区在左侧平缓铺开，青蓝色场连续环绕，边缘柔和而中央留白充足。完整柔焦光场铺满画布，均匀细微颗粒、自然宽缓过渡，中央低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免硬边、灰脏暗块。",
+      "collectedAt": "2026-11-03"
+    },
+    {
+      "id": "openai-put-ai-to-work-for-your-product-team",
+      "category": "model-launch-background",
+      "title": "浅青宽光与湖蓝柔面",
+      "src": "assets/inspiration-inbox/403c5c094781ef59bbee99be759e522f050637a258760bf3fdef07d5d83a4018.png",
+      "previewSrc": "assets/inspiration-previews/403c5c094781ef59bbee99be759e522f050637a258760bf3fdef07d5d83a4018.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/put-ai-to-work-for-your-product-team/",
+      "reason": "浅青宽光从左上延伸至中部，湖蓝色面在右侧展开，底部青白弧光自然融合，保持明亮低细节色场与宽阔留白；保留原图标题标志，只参考底层渐变。",
+      "tags": [
+        "浅青、青白、湖蓝",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用浅青、青白、湖蓝配色，浅青宽光从左上延伸至中部，湖蓝色面在右侧展开，底部青白弧光自然融合，保持明亮低细节色场与宽阔留白。完整柔焦光场铺满画布，均匀细微颗粒、自然宽缓过渡，中央低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免硬边、灰脏暗块。",
+      "collectedAt": "2026-11-03"
+    },
+    {
+      "id": "openai-introducing-chatgpt-search",
+      "category": "model-launch-background",
+      "title": "冰蓝天光与浅白弧面",
+      "src": "assets/inspiration-inbox/ad101a04a0e401db866c5b41b07af64c96c16b3b94bc37bf7fc712af9bf65772.png",
+      "previewSrc": "assets/inspiration-previews/ad101a04a0e401db866c5b41b07af64c96c16b3b94bc37bf7fc712af9bf65772.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/introducing-chatgpt-search/",
+      "reason": "青白宽光面在左下平缓展开，浅蓝从两侧自然融入，右上冰白斜光与天蓝色场连续交汇，整体明亮清透且留白开阔；保留原图标题标志，只参考底层渐变。",
+      "tags": [
+        "冰蓝、浅蓝、青白",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用冰蓝、浅蓝、青白配色，青白宽光面在左下平缓展开，浅蓝从两侧自然融入，右上冰白斜光与天蓝色场连续交汇，整体明亮清透且留白开阔。完整柔焦光场铺满画布，均匀细微颗粒、自然宽缓过渡，中央低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免硬边、灰脏暗块。",
+      "collectedAt": "2026-11-03"
+    },
+    {
+      "id": "openai-introducing-canvas",
+      "category": "model-launch-background",
+      "title": "暖橙柔光与桃粉斜带",
+      "src": "assets/inspiration-inbox/e77adc57d591a428e2e4c18317a85b08c0b0ac2e1af22ccd967b8e9fa6e1244a.png",
+      "previewSrc": "assets/inspiration-previews/e77adc57d591a428e2e4c18317a85b08c0b0ac2e1af22ccd967b8e9fa6e1244a.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/introducing-canvas/",
+      "reason": "暖橙色场铺满右侧与底部，桃粉柔带由左下斜向右上融入浅杏亮区，左上奶白微光自然展开，细微颗粒与柔和边界形成宽阔留白；保留原图标题标志，只参考底层渐变。",
+      "tags": [
+        "暖橙、浅杏、桃粉、奶白",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用暖橙、浅杏、桃粉、奶白配色，暖橙色场铺满右侧与底部，桃粉柔带由左下斜向右上融入浅杏亮区，左上奶白微光自然展开，细微颗粒与柔和边界形成宽阔留白。完整柔焦光场铺满画布，均匀细微颗粒、自然宽缓过渡，中央低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免硬边、灰脏暗块。",
+      "collectedAt": "2026-11-03"
+    },
+    {
+      "id": "openai-update-on-safety-and-security-practices",
+      "category": "model-launch-background",
+      "title": "暖橙斜光与浅粉柔雾",
+      "src": "assets/inspiration-inbox/b6381116605463c2011148187db5b10270e5a408cd2082e17dc8de1ae5ad9c8c.png",
+      "previewSrc": "assets/inspiration-previews/b6381116605463c2011148187db5b10270e5a408cd2082e17dc8de1ae5ad9c8c.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/update-on-safety-and-security-practices/",
+      "reason": "暖橙宽光铺满下半部，桃粉斜向柔带从左下向右上舒展，顶部浅杏亮面自然融合，少量淡紫沿弧线轻柔过渡，细微颗粒与宽阔低细节留白",
+      "tags": [
+        "暖橙、浅杏、桃粉、淡紫",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用暖橙、浅杏、桃粉、淡紫配色，暖橙宽光铺满下半部，桃粉斜向柔带从左下向右上舒展，顶部浅杏亮面自然融合，少量淡紫沿弧线轻柔过渡，细微颗粒与宽阔低细节留白。完整柔焦光场铺满画面，细微均匀颗粒、宽缓自然过渡，中央保留低细节明亮文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块、生硬分割和硬边折面。",
+      "collectedAt": "2026-11-04"
+    },
+    {
+      "id": "openai-new-tools-for-chatgpt-enterprise",
+      "category": "model-launch-background",
+      "title": "浅紫白底上的桃粉弧光",
+      "src": "assets/inspiration-inbox/df13372da239bae5be0775b00037280a37606a4aa3e8f8f605a664823aa101d1.png",
+      "previewSrc": "assets/inspiration-previews/df13372da239bae5be0775b00037280a37606a4aa3e8f8f605a664823aa101d1.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/new-tools-for-chatgpt-enterprise/",
+      "reason": "浅紫白色场铺底，桃粉宽弧从左上向右下舒展，弧面下方玫粉轻轻收深，右上与左下柔白亮面保持清透留白，边缘柔焦自然融合",
+      "tags": [
+        "浅紫白、桃粉、玫粉、柔白",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用浅紫白、桃粉、玫粉、柔白配色，浅紫白色场铺底，桃粉宽弧从左上向右下舒展，弧面下方玫粉轻轻收深，右上与左下柔白亮面保持清透留白，边缘柔焦自然融合。完整柔焦光场铺满画面，细微均匀颗粒、宽缓自然过渡，中央保留低细节明亮文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块、生硬分割和硬边折面。",
+      "collectedAt": "2026-11-04"
+    },
+    {
+      "id": "openai-openai-acquires-rockset",
+      "category": "model-launch-background",
+      "title": "杏粉云光与暖黄柔带",
+      "src": "assets/inspiration-inbox/1053edf3aa91894bb6150ff116e0198486d1d58ce56f03c3df5ecd48790c45c8.webp",
+      "previewSrc": "assets/inspiration-previews/1053edf3aa91894bb6150ff116e0198486d1d58ce56f03c3df5ecd48790c45c8.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/openai-acquires-rockset/",
+      "reason": "奶白宽云光由左上向右下缓慢铺开，桃粉色面在左侧自然融入浅杏亮场，底部暖黄光带沿宽弧舒展，细微柔焦纹理与明亮留白连续",
+      "tags": [
+        "浅杏、桃粉、奶白、暖黄",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用浅杏、桃粉、奶白、暖黄配色，奶白宽云光由左上向右下缓慢铺开，桃粉色面在左侧自然融入浅杏亮场，底部暖黄光带沿宽弧舒展，细微柔焦纹理与明亮留白连续。完整柔焦光场铺满画面，细微均匀颗粒、宽缓自然过渡，中央保留低细节明亮文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块、生硬分割和硬边折面。",
+      "collectedAt": "2026-11-04"
+    },
+    {
+      "id": "openai-openai-appoints-retired-us-army-general",
+      "category": "model-launch-background",
+      "title": "浅蓝色场中的黄绿弧光",
+      "src": "assets/inspiration-inbox/ccb23950cca074d8bdd418171b7c27e810562e2ce7290e2ac33c6f86f5a04b15.webp",
+      "previewSrc": "assets/inspiration-previews/ccb23950cca074d8bdd418171b7c27e810562e2ce7290e2ac33c6f86f5a04b15.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/openai-appoints-retired-us-army-general/",
+      "reason": "浅蓝光场铺满画面，柔黄宽弧由左侧向右下舒展，右上黄绿色面与湖蓝连续融合，中心保持清透明亮低细节留白与柔焦边界",
+      "tags": [
+        "浅蓝、湖蓝、柔黄、黄绿",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用浅蓝、湖蓝、柔黄、黄绿配色，浅蓝光场铺满画面，柔黄宽弧由左侧向右下舒展，右上黄绿色面与湖蓝连续融合，中心保持清透明亮低细节留白与柔焦边界。完整柔焦光场铺满画面，细微均匀颗粒、宽缓自然过渡，中央保留低细节明亮文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块、生硬分割和硬边折面。",
+      "collectedAt": "2026-11-04"
+    },
+    {
+      "id": "openai-a-thousand-fewer-paths-to-root",
+      "category": "model-launch-background",
+      "title": "冰蓝柔波与青柠斜向色带",
+      "src": "assets/inspiration-inbox/b8ae47144c26ddb8aa61141da3ed05fe2e5ce6205a0b2576d4df7b1fa13ef8a6.png",
+      "previewSrc": "assets/inspiration-previews/b8ae47144c26ddb8aa61141da3ed05fe2e5ce6205a0b2576d4df7b1fa13ef8a6.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/a-thousand-fewer-paths-to-root/",
+      "reason": "冰蓝铺满画面，淡青白色宽阔柔波从左下向右上舒展，青柠色带沿左上至右下穿过上半部，边缘柔焦融合，中下部保留大面积明亮蓝色留白。保留原图，仅参考底层渐变。",
+      "tags": [
+        "冰蓝、天蓝、淡青白、青柠绿",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用冰蓝、天蓝、淡青白、青柠绿配色。冰蓝铺满画面，淡青白色宽阔柔波从左下向右上舒展，青柠色带沿左上至右下穿过上半部，边缘柔焦融合，中下部保留大面积明亮蓝色留白。整体清透明亮，光场平滑过渡，可有极细微颗粒，避免硬边分割。无文字、无标志、无人物、无界面、无图表、无具象物体。",
+      "collectedAt": "2026-11-05"
+    },
+    {
+      "id": "openai-introducing-images-2-6",
+      "category": "model-launch-background",
+      "title": "蓝紫光弧与暖黄中心",
+      "src": "assets/inspiration-inbox/3417a622d013615ed55d93d18d1da9b093faf7d3416b3dc43a1293dc709a230a.png",
+      "previewSrc": "assets/inspiration-previews/3417a622d013615ed55d93d18d1da9b093faf7d3416b3dc43a1293dc709a230a.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/introducing-images-2-6/",
+      "reason": "天蓝与薰衣草紫自然融合，细长青白光弧从两侧边缘向画面中部弯曲流动，下方中心形成柔暖黄色光场并向外过渡成淡粉，顶部和中央留出宽阔明亮区域。保留原图，仅参考底层渐变。",
+      "tags": [
+        "天蓝、薰衣草紫、淡粉、暖黄",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用天蓝、薰衣草紫、淡粉、暖黄配色。天蓝与薰衣草紫自然融合，细长青白光弧从两侧边缘向画面中部弯曲流动，下方中心形成柔暖黄色光场并向外过渡成淡粉，顶部和中央留出宽阔明亮区域。整体清透明亮，光场平滑过渡，可有极细微颗粒，避免硬边分割。无文字、无标志、无人物、无界面、无图表、无具象物体。",
+      "collectedAt": "2026-11-05"
+    },
+    {
+      "id": "openai-put-ai-to-work-for-marketing-teams",
+      "category": "model-launch-background",
+      "title": "蓝青斜向弧带与亮蓝留白",
+      "src": "assets/inspiration-inbox/2add26f26181e76ef365ea21d31d297fac1470995d3557c4de194552d24deddb.png",
+      "previewSrc": "assets/inspiration-previews/2add26f26181e76ef365ea21d31d297fac1470995d3557c4de194552d24deddb.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/business/put-ai-to-work-for-marketing-teams/",
+      "reason": "淡冰蓝占据画面上部与中央右侧，浓青蓝弧带沿左上边缘下行，底部一条宽阔青蓝色带向右侧抬升，交界自然晕染，中央保留明亮文案留白。原图保留标题，只参考底层渐变。",
+      "tags": [
+        "天蓝、青蓝、淡冰蓝",
+        "渐变背景参考"
+      ],
+      "prompt": "无文字抽象渐变背景，采用天蓝、青蓝、淡冰蓝配色。淡冰蓝占据画面上部与中央右侧，浓青蓝弧带沿左上边缘下行，底部一条宽阔青蓝色带向右侧抬升，交界自然晕染，中央保留明亮文案留白。光场自然融合，保持细微颗粒和柔和但可读的色彩层次，画面干净清透。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块与硬边分割。",
+      "collectedAt": "2026-11-06"
+    },
+    {
+      "id": "openai-solving-complex-problems-with-openai-o1-models",
+      "category": "model-launch-background",
+      "title": "碧绿与水蓝交融的柔焦色场",
+      "src": "assets/inspiration-inbox/91e0f7fd6160fc8964dd341ed1061d4939d41c5b4134406014c9530bb59b5446.png",
+      "previewSrc": "assets/inspiration-previews/91e0f7fd6160fc8964dd341ed1061d4939d41c5b4134406014c9530bb59b5446.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/business/solving-complex-problems-with-openai-o1-models/",
+      "reason": "碧绿色从左上向水蓝色的右下自然融合，中央有极浅青白光晕，底部左侧青绿与右侧水蓝形成轻微波动，整体没有硬边，留出宽阔的中央浅色区。原图保留标题，只参考底层渐变。",
+      "tags": [
+        "碧绿、青绿、水蓝、淡青白",
+        "渐变背景参考"
+      ],
+      "prompt": "无文字抽象渐变背景，采用碧绿、青绿、水蓝、淡青白配色。碧绿色从左上向水蓝色的右下自然融合，中央有极浅青白光晕，底部左侧青绿与右侧水蓝形成轻微波动，整体没有硬边，留出宽阔的中央浅色区。光场自然融合，保持细微颗粒和柔和但可读的色彩层次，画面干净清透。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块与硬边分割。",
+      "collectedAt": "2026-11-06"
+    },
+    {
+      "id": "openai-put-ai-to-work-automate-and-scale-financial-operations",
+      "category": "model-launch-background",
+      "title": "青蓝宽幅斜向光带",
+      "src": "assets/inspiration-inbox/c0e47d813fe960e13d1036f8479b256ef33c6289527264a507ba3ded4bfa987a.png",
+      "previewSrc": "assets/inspiration-previews/c0e47d813fe960e13d1036f8479b256ef33c6289527264a507ba3ded4bfa987a.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/business/put-ai-to-work-automate-and-scale-financial-operations/",
+      "reason": "明青蓝铺底，一条宽阔浅冰蓝色光带从左下向右上弯曲舒展，下方青蓝色块柔和收拢成弧形走势，交界有微细颗粒，左上与右下保留完整色场。原图保留标题，只参考底层渐变。",
+      "tags": [
+        "明青蓝、天蓝、浅冰蓝",
+        "渐变背景参考"
+      ],
+      "prompt": "无文字抽象渐变背景，采用明青蓝、天蓝、浅冰蓝配色。明青蓝铺底，一条宽阔浅冰蓝色光带从左下向右上弯曲舒展，下方青蓝色块柔和收拢成弧形走势，交界有微细颗粒，左上与右下保留完整色场。光场自然融合，保持细微颗粒和柔和但可读的色彩层次，画面干净清透。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块与硬边分割。",
+      "collectedAt": "2026-11-06"
+    },
+    {
+      "id": "openai-enabling-a-data-driven-workforce-webinar",
+      "category": "model-launch-background",
+      "title": "淡蓝光面与薄荷色底光",
+      "src": "assets/inspiration-inbox/44cda7c1da729861739d2687a710d713b0e44eaf12ddb9bfad66bea481180d1f.png",
+      "previewSrc": "assets/inspiration-previews/44cda7c1da729861739d2687a710d713b0e44eaf12ddb9bfad66bea481180d1f.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/business/enabling-a-data-driven-workforce-webinar/",
+      "reason": "天蓝从左上向右上浅冰蓝平滑渐变，中央一条略深的青蓝柔波从左侧向右下滑行，底部薄荷青绿透出柔光，上半部和中央保留大面积连续留白。原图保留标题，只参考底层渐变。",
+      "tags": [
+        "天蓝、浅冰蓝、薄荷青绿",
+        "渐变背景参考"
+      ],
+      "prompt": "无文字抽象渐变背景，采用天蓝、浅冰蓝、薄荷青绿配色。天蓝从左上向右上浅冰蓝平滑渐变，中央一条略深的青蓝柔波从左侧向右下滑行，底部薄荷青绿透出柔光，上半部和中央保留大面积连续留白。光场自然融合，保持细微颗粒和柔和但可读的色彩层次，画面干净清透。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块与硬边分割。",
+      "collectedAt": "2026-11-06"
+    },
+    {
+      "id": "openai-people-first-ai-fund",
+      "category": "model-launch-background",
+      "title": "柔粉斜向光带与薄荷底色",
+      "src": "assets/inspiration-inbox/d04321a3b5a8838413a7ed5c8a60b09f1fcd7b270d6186395c7faabab903b4a5.png",
+      "previewSrc": "assets/inspiration-previews/d04321a3b5a8838413a7ed5c8a60b09f1fcd7b270d6186395c7faabab903b4a5.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/people-first-ai-fund/",
+      "reason": "柔粉色宽光带由左上向右下舒展，右上奶油黄色透出暖光，底部浅薄荷绿承接色带，边缘自然晕染，中央与右上保留明亮宽阔留白。保留原图，参考底层渐变。",
+      "tags": [
+        "柔粉、奶油黄、浅薄荷绿",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用柔粉、奶油黄、浅薄荷绿配色。柔粉色宽光带由左上向右下舒展，右上奶油黄色透出暖光，底部浅薄荷绿承接色带，边缘自然晕染，中央与右上保留明亮宽阔留白。光场柔和明亮，保留可读的颜色层次与自然过渡，整体干净通透。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块和硬边分割。",
+      "collectedAt": "2026-11-09"
+    },
+    {
+      "id": "openai-put-ai-to-work-lessons-from-hundreds-of-successful-deployments",
+      "category": "model-launch-background",
+      "title": "水蓝斜向柔波与青绿顶光",
+      "src": "assets/inspiration-inbox/228e3cbdeae329bf23668a72433026663343bd4dca2a9930efa1821f655b01cc.png",
+      "previewSrc": "assets/inspiration-previews/228e3cbdeae329bf23668a72433026663343bd4dca2a9930efa1821f655b01cc.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/business/put-ai-to-work-lessons-from-hundreds-of-successful-deployments/",
+      "reason": "上方淡青白色亮面向右上青绿色柔和过渡，一条宽阔蓝色波带从左下向右上穿过中部，下方保持清透蓝色留白，光带边缘柔焦并保留细微颗粒。保留原图，参考底层渐变。",
+      "tags": [
+        "水蓝、淡青白、青绿色",
+        "渐变背景参考"
+      ],
+      "prompt": "抽象渐变背景，采用水蓝、淡青白、青绿色配色。上方淡青白色亮面向右上青绿色柔和过渡，一条宽阔蓝色波带从左下向右上穿过中部，下方保持清透蓝色留白，光带边缘柔焦并保留细微颗粒。光场柔和明亮，保留可读的颜色层次与自然过渡，整体干净通透。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块和硬边分割。",
+      "collectedAt": "2026-11-09"
+    },
+    {
+      "id": "openai-chatgpt-enterprise-aws-marketplace",
+      "category": "model-launch-background",
+      "title": "蓝粉相融的暖光竖向色场",
+      "src": "assets/inspiration-inbox/03910f72c4b62eb5fb06176649f08b53d64fb95f6920d61ad839b54f6a6f3927.png",
+      "previewSrc": "assets/inspiration-previews/03910f72c4b62eb5fb06176649f08b53d64fb95f6920d61ad839b54f6a6f3927.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/chatgpt-enterprise-aws-marketplace/",
+      "reason": "左侧清透天蓝与右侧柔粉暖桃色经中央薰衣草紫自然交融，右上有浅暖光，整幅色场连续，留白宽阔；保留原图标题，仅参考底层渐变。",
+      "tags": [
+        "蓝粉渐变",
+        "细微颗粒",
+        "渐变背景参考"
+      ],
+      "prompt": "横向抽象渐变背景，左侧以清透明亮的天蓝和冰蓝为主，右侧为柔粉与暖桃色，中央通过浅薰衣草紫自然交融。宽阔的竖向柔焦色带微微弯曲，右上泛出淡暖光，底部保持连续饱满的蓝粉色场。保留极细微颗粒质感，中央与上方预留宽阔文案留白，颜色层次清晰但边界柔和，整体明亮通透。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块、硬边分割和星空。",
+      "collectedAt": "2026-11-10"
+    },
+    {
+      "id": "pinterest-857654322781801037",
+      "category": "character-action",
+      "title": "腾空屈膝与张掌定格",
+      "src": "assets/inspiration-inbox/63fd4aa65baeaa1028ecb54d7a3c2aa88416627ca8d7e18e66f67791b667e3f4.jpg",
+      "previewSrc": "assets/inspiration-previews/63fd4aa65baeaa1028ecb54d7a3c2aa88416627ca8d7e18e66f67791b667e3f4.webp",
+      "source": "Pinterest",
+      "sourceUrl": "https://www.pinterest.com/pin/857654322781801037/",
+      "reason": "前后屈膝与一高一低的手势轮廓分离，双手和赤足都在画面内，便于拆解动作。",
+      "tags": [
+        "腾空动作",
+        "全身竖幅",
+        "近正面略侧，全身竖幅，机位约与躯干齐平"
+      ],
+      "prompt": "竖幅商业运动人像，浅暖灰无缝影棚，柔和侧前光，地面留出低对比度落影。相机在人物躯干高度，近正面略侧拍摄全身。人物在腾空最高点定格，一膝向前抬起、同侧小腿斜向下，另一腿屈膝向后，后脚向后伸直。一只手张开五指举到眼侧，另一侧肘向外抬起，手腕和指尖放松下垂，头发向后扬起。四肢轮廓彼此分开，双手、手指、双足及发梢完整保留，脚下和头顶留白。无文字、无标志、无水印、无其他人物。",
+      "collectedAt": "2026-11-13"
+    },
+    {
+      "id": "pinterest-7951736836935653",
+      "category": "character-action",
+      "title": "斜向腾跃的前抬膝与后伸腿",
+      "src": "assets/inspiration-inbox/33b79183d59c6cebe4929fd5d0bedf691c19f139e8a845509e79171619b34ee6.png",
+      "previewSrc": "assets/inspiration-previews/33b79183d59c6cebe4929fd5d0bedf691c19f139e8a845509e79171619b34ee6.webp",
+      "source": "Pinterest",
+      "sourceUrl": "https://www.pinterest.com/pin/7951736836935653/",
+      "reason": "高抬膝与远侧伸腿形成明确的推进方向，低机位放大近腿，鞋尖与两臂保留在画面内。",
+      "tags": [
+        "腾空动作",
+        "全身竖幅",
+        "低机位从侧前方仰拍，全身竖幅，对角线构图"
+      ],
+      "prompt": "运动时尚摄影，竖幅全身。用低机位从人物侧前方仰拍，定格向右上方腾跃的瞬间。近侧大腿高抬，膝盖弯曲，小腿向下；远侧腿向左下方伸展，双脚离地。近侧前臂屈起靠近脸旁，另一臂向后摆，肩部带动躯干略微转向镜头。深蓝灰干净墙面仅留一条淡斜线，底部少量橙棕台面，侧上方硬光勾勒人物。躯干和两腿形成对角线，头顶、双肘、手部与两只鞋完整留在画面中，预留腾跃空间。无文字、无标志、无水印、无其他人物。",
+      "collectedAt": "2026-11-13"
+    },
+    {
+      "id": "pinterest-114208540530747659",
+      "category": "character-action",
+      "title": "蓝棚腾跃的交叉摆臂",
+      "src": "assets/inspiration-inbox/87301c874651d227c68f70f4e7738223d3fccf851d142da7bd27cd7aff931d33.jpg",
+      "previewSrc": "assets/inspiration-previews/87301c874651d227c68f70f4e7738223d3fccf851d142da7bd27cd7aff931d33.webp",
+      "source": "Pinterest",
+      "sourceUrl": "https://www.pinterest.com/pin/marcus-eriksson--114208540530747659/",
+      "reason": "两条腿和两臂在蓝色背景上轮廓清楚，横过胸前的前臂可对照精选样本的交错手势。",
+      "tags": [
+        "腾跃",
+        "全身动作"
+      ],
+      "prompt": "竖幅全身运动摄影，侧前方平视定格腾跃。人物面向画面左侧，近侧膝抬高弯曲，远侧腿斜向右下伸长，两脚离地。近侧前臂横过胸前、手掌侧立，远侧手臂沿右上斜线伸直，躯干轻微前倾，四肢形成清楚的对角线。明亮纯蓝无缝影棚，左上浅青光，地面有柔和落影。头顶、指尖与双脚完整留在画面内，前方及脚下留白，无文字、无标志、无水印、无多余人物。",
+      "collectedAt": "2026-11-14"
+    },
+    {
+      "id": "pinterest-553942822898336874",
+      "category": "character-action",
+      "title": "侧面跨跃的高膝与后伸臂",
+      "src": "assets/inspiration-inbox/bbf5a8cff8df1339c8ee47d525a8ae2c5423d6f34f31b9ba1f5778e81776eeb8.jpg",
+      "previewSrc": "assets/inspiration-previews/bbf5a8cff8df1339c8ee47d525a8ae2c5423d6f34f31b9ba1f5778e81776eeb8.webp",
+      "source": "Pinterest",
+      "sourceUrl": "https://www.pinterest.com/pin/nike-incorporates-aeroswift-technology-within-track-field-football-and-basketball-uniforms--553942822898336874/",
+      "reason": "侧向机位显示前抬膝、后腿与摆臂的相互位置，手与鞋都在画面内。可对照精选样本的抬手轮廓。",
+      "tags": [
+        "腾跃",
+        "全身动作"
+      ],
+      "prompt": "横幅全身运动摄影，从人物侧面平视，定格向右跨跃。前膝弯曲接近直角，小腿自然垂落，后腿伸向左下方，前臂举至脸侧且手掌打开，另一臂朝左上方伸直，身体微前倾。炭灰无缝影棚，中央黄绿与浅紫柔光从背后勾出轮廓，地面保留轻微反影。四肢轮廓分开，双手手指、鞋尖和整个头部完整入画，右方留出运动空间，无文字、无标志、无水印、无多余人物。",
+      "collectedAt": "2026-11-14"
+    },
+    {
+      "id": "behance-162689973-adab64",
+      "category": "character-action",
+      "title": "单腿撑地的俯身探掌",
+      "src": "assets/inspiration-inbox/b585b13f1719dd942daeeaf8358db33a36cdb3c60bf16db28baad6677efdb3a9.jpg",
+      "previewSrc": "assets/inspiration-previews/b585b13f1719dd942daeeaf8358db33a36cdb3c60bf16db28baad6677efdb3a9.webp",
+      "source": "Behance",
+      "sourceUrl": "https://www.behance.net/gallery/162689973/Echo",
+      "reason": "单腿支点清楚，身体前倾和前伸手掌形成纵深，双手及双脚完整入画。",
+      "tags": [
+        "单脚支撑",
+        "前伸手势",
+        "全身"
+      ],
+      "prompt": "商业运动人像，竖幅全身，镜头从正面略偏侧拍摄，前伸手掌有自然的近大远小。人物以一只脚稳定踩地，躯干向镜头前下方倾斜，另一条腿屈膝后抬。一臂从支撑腿前方伸向画面右下，掌心朝上、五指展开，另一臂向后上方斜伸取得平衡。蓝紫无缝影棚，暖橙侧光与地面淡反光突出轮廓，上下留出动作空间，双手指尖、双足与头部完整在画面内。无文字、无标志、无水印、无其他人物。",
+      "collectedAt": "2026-11-16"
+    },
+    {
+      "id": "pinterest-310396599287593002",
+      "category": "character-action",
+      "title": "双臂斜展的腾空劈腿跃",
+      "src": "assets/inspiration-inbox/d2f76587eda34976a5ecb4888239c8e5b8fa548eda1a2682063feaf8696ae667.jpg",
+      "previewSrc": "assets/inspiration-previews/d2f76587eda34976a5ecb4888239c8e5b8fa548eda1a2682063feaf8696ae667.webp",
+      "source": "Pinterest",
+      "sourceUrl": "https://www.pinterest.com/pin/lyrical-dance-split-jump--310396599287593002/",
+      "reason": "腿脚及手指均入画，双臂高低与双腿延伸方向对应，便于复用姿势和构图。",
+      "tags": [
+        "腾跃",
+        "全身动作"
+      ],
+      "prompt": "竖幅全身舞蹈摄影，暖灰无缝影棚，主体后方柔光逐渐向四周收暗。相机平视略偏正面，定格舞者腾空劈腿的最高点，左右腿伸直成横向微斜的展开线，双脚绷直，一臂伸向右上，另一臂伸向左下，头转向较低的手臂，躯干保持直立。指尖、发梢和脚尖完整留在画面内，人物下方及两侧留空。无文字、无标志、无水印、无其他人物。",
+      "collectedAt": "2026-11-17"
+    },
+    {
+      "id": "openai-introducing-chatgpt-health",
+      "category": "model-launch-background",
+      "title": "青蓝粉雾与右下暖橙光场",
+      "src": "assets/inspiration-inbox/83eeb4f68aff8d8396e9a1d5fb31db08aad8f3dfc24693fc69417e463a4b1d46.png",
+      "previewSrc": "assets/inspiration-previews/83eeb4f68aff8d8396e9a1d5fb31db08aad8f3dfc24693fc69417e463a4b1d46.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/introducing-chatgpt-health/",
+      "reason": "青蓝和浅粉形成连续的明亮底色，右下金橙提供暖色重心，中央与上方有文案空间。原图保留标题。",
+      "tags": [
+        "多色渐变",
+        "柔焦光场"
+      ],
+      "prompt": "方形抽象渐变底图，上边和左侧铺开清透青蓝，从边缘向中央柔和融入大面积奶油浅粉，左上小片暖粉晕染，右下汇聚金黄到杏橙的宽幅暖光，边缘自然散入浅粉。柔焦色团彼此连续融合，整体明亮，右下颜色略浓，中央与上方保持低细节文案留白。无文字、无标志、无人物、无具象物体、无界面、无图表，避免硬边和暗块。",
+      "collectedAt": "2026-11-17"
+    },
+    {
+      "id": "openai-perplexity-and-intelligence",
+      "category": "model-launch-background",
+      "title": "杏橙中央与浅粉四角",
+      "src": "assets/inspiration-inbox/2cfb3de7936b20ce97b0d6caa1bd0a9106ee370508ae8d5fcd409c013dba0fcc.png",
+      "previewSrc": "assets/inspiration-previews/2cfb3de7936b20ce97b0d6caa1bd0a9106ee370508ae8d5fcd409c013dba0fcc.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/perplexity-and-intelligence/",
+      "reason": "画面中央为宽阔杏橙色团，四角浅粉自然渗入，细微均匀颗粒；原图文字保留，参考完整渐变底色与留白。",
+      "tags": [
+        "杏橙、珊瑚粉、奶油粉",
+        "渐变背景参考"
+      ],
+      "prompt": "横向抽象渐变背景，使用杏橙、珊瑚粉、奶油粉配色。画面中央为宽阔杏橙色团，四角浅粉自然渗入，细微均匀颗粒。整体明亮清透，光场自然漫射，色块之间连续融合，保留细微均匀颗粒，中央与上方预留宽阔低细节文案空间。无文字、无标志、无人物、无界面、无图表、无具象物体，避免脏灰暗块与硬边分割。",
+      "collectedAt": "2026-11-23"
+    },
+    {
+      "id": "openai-introducing-medchembench",
+      "category": "model-launch-background",
+      "title": "紫色柔雾与左下橙光",
+      "src": "assets/inspiration-inbox/e40c50e181713f7e88a91f4498d3d6cb942d30c22627871a0125b07d7688865d.png",
+      "previewSrc": "assets/inspiration-previews/e40c50e181713f7e88a91f4498d3d6cb942d30c22627871a0125b07d7688865d.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/introducing-medchembench/",
+      "reason": "中部与右侧紫色柔雾铺展，左下橙光向上扩散，右上浅粉提亮，细微颗粒；原图文字保留，参考完整渐变底色与留白。",
+      "tags": [
+        "薰衣草紫、柔粉、暖橙",
+        "渐变背景参考"
+      ],
+      "prompt": "横向抽象渐变背景，使用薰衣草紫、柔粉、暖橙配色。中部与右侧紫色柔雾铺展，左下橙光向上扩散，右上浅粉提亮，细微颗粒。整体明亮清透，光场自然漫射，色块之间连续融合，保留细微均匀颗粒，中央与上方预留宽阔低细节文案空间。无文字、无标志、无人物、无界面、无图表、无具象物体，避免脏灰暗块与硬边分割。",
+      "collectedAt": "2026-11-23"
+    },
+    {
+      "id": "openai-research-acceleration-jagged-frontier",
+      "category": "model-launch-background",
+      "title": "青蓝横向清透光场",
+      "src": "assets/inspiration-inbox/f27c8f20288a687b71d21ce6ce5c39ef4babd704803648486ca0fa4f25bc4862.png",
+      "previewSrc": "assets/inspiration-previews/f27c8f20288a687b71d21ce6ce5c39ef4babd704803648486ca0fa4f25bc4862.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/research-acceleration-jagged-frontier/",
+      "reason": "宽阔青蓝色场横向延伸，顶部中央浅色柔光与右下青绿自然相融；原图文字保留，参考完整渐变底色与留白。",
+      "tags": [
+        "天蓝、青色、浅薄荷",
+        "渐变背景参考"
+      ],
+      "prompt": "横向抽象渐变背景，使用天蓝、青色、浅薄荷配色。宽阔青蓝色场横向延伸，顶部中央浅色柔光与右下青绿自然相融。整体明亮清透，光场自然漫射，色块之间连续融合，保留细微均匀颗粒，中央与上方预留宽阔低细节文案空间。无文字、无标志、无人物、无界面、无图表、无具象物体，避免脏灰暗块与硬边分割。",
+      "collectedAt": "2026-11-23"
+    },
+    {
+      "id": "openai-managing-frontier-ai-risk",
+      "category": "model-launch-background",
+      "title": "蓝紫斜向柔雾",
+      "src": "assets/inspiration-inbox/d4578888194f5b113bf5da0bc880a8a919491d6e79bcac112e589716c475499d.png",
+      "previewSrc": "assets/inspiration-previews/d4578888194f5b113bf5da0bc880a8a919491d6e79bcac112e589716c475499d.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/managing-frontier-ai-risk/",
+      "reason": "左侧浅紫柔雾沿斜向进入蓝色中心，底部浅紫向右上融合，宽色带边缘柔和；原图文字保留，参考完整渐变底色与留白。",
+      "tags": [
+        "钴蓝、浅紫、薰衣草紫",
+        "渐变背景参考"
+      ],
+      "prompt": "横向抽象渐变背景，使用钴蓝、浅紫、薰衣草紫配色。左侧浅紫柔雾沿斜向进入蓝色中心，底部浅紫向右上融合，宽色带边缘柔和。整体明亮清透，光场自然漫射，色块之间连续融合，保留细微均匀颗粒，中央与上方预留宽阔低细节文案空间。无文字、无标志、无人物、无界面、无图表、无具象物体，避免脏灰暗块与硬边分割。",
+      "collectedAt": "2026-11-23"
+    },
+    {
+      "id": "openai-astra-law-6-2",
+      "category": "model-launch-background",
+      "title": "青蓝中央与边角黄绿光",
+      "src": "assets/inspiration-inbox/0576c1694a6e8c94b84613efb1facac3391c975d10a8952172b39f2cac34bca8.png",
+      "previewSrc": "assets/inspiration-previews/0576c1694a6e8c94b84613efb1facac3391c975d10a8952172b39f2cac34bca8.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/astra-law-6-2/",
+      "reason": "中心青蓝色场平缓，左上黄绿柔光与右下浅青自然融入，边缘清透；原图文字保留，参考完整渐变底色与留白。",
+      "tags": [
+        "青蓝、湖蓝、柠檬黄绿",
+        "渐变背景参考"
+      ],
+      "prompt": "横向抽象渐变背景，使用青蓝、湖蓝、柠檬黄绿配色。中心青蓝色场平缓，左上黄绿柔光与右下浅青自然融入，边缘清透。整体明亮清透，光场自然漫射，色块之间连续融合，保留细微均匀颗粒，中央与上方预留宽阔低细节文案空间。无文字、无标志、无人物、无界面、无图表、无具象物体，避免脏灰暗块与硬边分割。",
+      "collectedAt": "2026-11-23"
+    },
+    {
+      "id": "openai-strengthening-online-child-safety",
+      "category": "model-launch-background",
+      "title": "浅青蓝与左下嫩绿光",
+      "src": "assets/inspiration-inbox/f298470de541a50d01baee7c3b2ed1c1d432c9a437e08aed84874cd268c7c91f.png",
+      "previewSrc": "assets/inspiration-previews/f298470de541a50d01baee7c3b2ed1c1d432c9a437e08aed84874cd268c7c91f.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/strengthening-online-child-safety/",
+      "reason": "浅天蓝底色由右向左自然融入薄荷绿，左下嫩黄绿柔光形成向上走势，顶部浅青提亮；原图文字保留，参考完整渐变底色与留白。",
+      "tags": [
+        "浅天蓝、薄荷绿、嫩黄绿",
+        "渐变背景参考"
+      ],
+      "prompt": "横向抽象渐变背景，使用浅天蓝、薄荷绿、嫩黄绿配色。浅天蓝底色由右向左自然融入薄荷绿，左下嫩黄绿柔光形成向上走势，顶部浅青提亮。整体明亮清透，光场自然漫射，色块之间连续融合，保留细微均匀颗粒，中央与上方预留宽阔低细节文案空间。无文字、无标志、无人物、无界面、无图表、无具象物体，避免脏灰暗块与硬边分割。",
+      "collectedAt": "2026-11-23"
+    },
+    {
+      "id": "openai-lvmh-media-division-partnership",
+      "category": "model-launch-background",
+      "title": "粉蓝交错的竖向柔光",
+      "src": "assets/inspiration-inbox/88cc6ac52c0080420c80dfc51866967d511379c497ba58cba1109034141dd196.png",
+      "previewSrc": "assets/inspiration-previews/88cc6ac52c0080420c80dfc51866967d511379c497ba58cba1109034141dd196.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/lvmh-media-division-partnership/",
+      "reason": "中央蓝色宽光带纵向铺展，左右粉紫柔光轻微弯曲相融，边缘低细节；原图文字保留，参考完整渐变底色与留白。",
+      "tags": [
+        "天蓝、浅粉、淡紫",
+        "渐变背景参考"
+      ],
+      "prompt": "横向抽象渐变背景，使用天蓝、浅粉、淡紫配色。中央蓝色宽光带纵向铺展，左右粉紫柔光轻微弯曲相融，边缘低细节。整体明亮清透，光场自然漫射，色块之间连续融合，保留细微均匀颗粒，中央与上方预留宽阔低细节文案空间。无文字、无标志、无人物、无界面、无图表、无具象物体，避免脏灰暗块与硬边分割。",
+      "collectedAt": "2026-11-23"
+    },
+    {
+      "id": "openai-our-first-phase-of-embedded-assessments",
+      "category": "model-launch-background",
+      "title": "浅绿聚光的青绿色场",
+      "src": "assets/inspiration-inbox/cf8bc4c384911a339b13ad82bbd9a04ed4c61d6a274fb0735e53c17540851442.png",
+      "previewSrc": "assets/inspiration-previews/cf8bc4c384911a339b13ad82bbd9a04ed4c61d6a274fb0735e53c17540851442.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/our-first-phase-of-embedded-assessments/",
+      "reason": "中央较浓青绿被左上与边缘浅薄荷光包围，宽阔柔焦色团连成完整底色；原图文字保留，参考完整渐变底色与留白。",
+      "tags": [
+        "薄荷绿、草绿、青绿",
+        "渐变背景参考"
+      ],
+      "prompt": "横向抽象渐变背景，使用薄荷绿、草绿、青绿配色。中央较浓青绿被左上与边缘浅薄荷光包围，宽阔柔焦色团连成完整底色。整体明亮清透，光场自然漫射，色块之间连续融合，保留细微均匀颗粒，中央与上方预留宽阔低细节文案空间。无文字、无标志、无人物、无界面、无图表、无具象物体，避免脏灰暗块与硬边分割。",
+      "collectedAt": "2026-11-23"
+    },
+    {
+      "id": "openai-more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
+      "category": "model-launch-background",
+      "title": "浅青绿斜向漫射光",
+      "src": "assets/inspiration-inbox/1ee2368946f03c1dfff947f9859778420a601213c1ec084f418afc14088093b2.png",
+      "previewSrc": "assets/inspiration-previews/1ee2368946f03c1dfff947f9859778420a601213c1ec084f418afc14088093b2.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare/",
+      "reason": "左上浅薄荷柔光沿斜向扩散，中央青色与右下柔绿形成连续色场；原图文字保留，参考完整渐变底色与留白。",
+      "tags": [
+        "浅薄荷、青色、柔绿",
+        "渐变背景参考"
+      ],
+      "prompt": "横向抽象渐变背景，使用浅薄荷、青色、柔绿配色。左上浅薄荷柔光沿斜向扩散，中央青色与右下柔绿形成连续色场。整体明亮清透，光场自然漫射，色块之间连续融合，保留细微均匀颗粒，中央与上方预留宽阔低细节文案空间。无文字、无标志、无人物、无界面、无图表、无具象物体，避免脏灰暗块与硬边分割。",
+      "collectedAt": "2026-11-23"
+    },
+    {
+      "id": "openai-advancing-computer-use-for-healthcare-teams",
+      "category": "model-launch-background",
+      "title": "紫雾斜入蓝色空间",
+      "src": "assets/inspiration-inbox/c7d7b57d2fbc4634242817a47c4da3958a092ca2ee40a69e5f509797762f0f71.png",
+      "previewSrc": "assets/inspiration-previews/c7d7b57d2fbc4634242817a47c4da3958a092ca2ee40a69e5f509797762f0f71.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/advancing-computer-use-for-healthcare-teams/",
+      "reason": "左下淡紫柔雾斜向铺向右上蓝色区，左上少量浅紫光自然融入，中央低细节；原图文字保留，参考完整渐变底色与留白。",
+      "tags": [
+        "淡紫、薰衣草紫、明亮蓝",
+        "渐变背景参考"
+      ],
+      "prompt": "横向抽象渐变背景，使用淡紫、薰衣草紫、明亮蓝配色。左下淡紫柔雾斜向铺向右上蓝色区，左上少量浅紫光自然融入，中央低细节。整体明亮清透，光场自然漫射，色块之间连续融合，保留细微均匀颗粒，中央与上方预留宽阔低细节文案空间。无文字、无标志、无人物、无界面、无图表、无具象物体，避免脏灰暗块与硬边分割。",
+      "collectedAt": "2026-11-23"
+    },
+    {
+      "id": "openai-introducing-chatgpt-wallet",
+      "category": "model-launch-background",
+      "title": "青绿柔光的弧形走势",
+      "src": "assets/inspiration-inbox/706a82ea0f932c46ede5b0d83ec83f21c85813143dc50e28543b4cfcd4e2ea88.png",
+      "previewSrc": "assets/inspiration-previews/706a82ea0f932c46ede5b0d83ec83f21c85813143dc50e28543b4cfcd4e2ea88.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/introducing-chatgpt-wallet/",
+      "reason": "中央青绿色场沿宽弧线向左下舒展，顶部和左侧浅薄荷柔光自然混合；原图文字保留，参考完整渐变底色与留白。",
+      "tags": [
+        "青绿、湖绿、浅薄荷",
+        "渐变背景参考"
+      ],
+      "prompt": "横向抽象渐变背景，使用青绿、湖绿、浅薄荷配色。中央青绿色场沿宽弧线向左下舒展，顶部和左侧浅薄荷柔光自然混合。整体明亮清透，光场自然漫射，色块之间连续融合，保留细微均匀颗粒，中央与上方预留宽阔低细节文案空间。无文字、无标志、无人物、无界面、无图表、无具象物体，避免脏灰暗块与硬边分割。",
+      "collectedAt": "2026-11-23"
+    },
+    {
+      "id": "openai-helping-caregivers-use-ai-in-everyday-life",
+      "category": "model-launch-background",
+      "title": "粉紫中央与左右暖光",
+      "src": "assets/inspiration-inbox/50922629bb9ac154b2df5bc75b524b3585615f5a14773545040ebcdd83612ebf.png",
+      "previewSrc": "assets/inspiration-previews/50922629bb9ac154b2df5bc75b524b3585615f5a14773545040ebcdd83612ebf.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life/",
+      "reason": "中央淡紫竖向色带与柔粉相融，左右杏黄和暖橙从边缘缓缓渗入；原图文字保留，参考完整渐变底色与留白。",
+      "tags": [
+        "淡紫、柔粉、杏黄、暖橙",
+        "渐变背景参考"
+      ],
+      "prompt": "横向抽象渐变背景，使用淡紫、柔粉、杏黄、暖橙配色。中央淡紫竖向色带与柔粉相融，左右杏黄和暖橙从边缘缓缓渗入。整体明亮清透，光场自然漫射，色块之间连续融合，保留细微均匀颗粒，中央与上方预留宽阔低细节文案空间。无文字、无标志、无人物、无界面、无图表、无具象物体，避免脏灰暗块与硬边分割。",
+      "collectedAt": "2026-11-23"
+    },
+    {
+      "id": "openai-closing-ai-guidance-gap-education",
+      "category": "model-launch-background",
+      "title": "青绿到明蓝的横向融合",
+      "src": "assets/inspiration-inbox/d66de3887655108fcdaeb412c04baa3b9450f226c8b7b2df394a49b236bf857b.png",
+      "previewSrc": "assets/inspiration-previews/d66de3887655108fcdaeb412c04baa3b9450f226c8b7b2df394a49b236bf857b.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/closing-ai-guidance-gap-education/",
+      "reason": "左侧嫩绿柔光经中央青绿自然融入右侧湖蓝，低细节宽幅色场带细微颗粒；原图文字保留，参考完整渐变底色与留白。",
+      "tags": [
+        "嫩绿、青绿、湖蓝",
+        "渐变背景参考"
+      ],
+      "prompt": "横向抽象渐变背景，使用嫩绿、青绿、湖蓝配色。左侧嫩绿柔光经中央青绿自然融入右侧湖蓝，低细节宽幅色场带细微颗粒。整体明亮清透，光场自然漫射，色块之间连续融合，保留细微均匀颗粒，中央与上方预留宽阔低细节文案空间。无文字、无标志、无人物、无界面、无图表、无具象物体，避免脏灰暗块与硬边分割。",
+      "collectedAt": "2026-11-23"
+    },
+    {
+      "id": "openai-ai-effect-on-freelance-work",
+      "category": "model-launch-background",
+      "title": "蓝粉交织的弧形柔光",
+      "src": "assets/inspiration-inbox/31fa2c85a58b0ce44c21e3c0b7ef53d0cedca7d835a3fc61b0eb3f99022e343f.png",
+      "previewSrc": "assets/inspiration-previews/31fa2c85a58b0ce44c21e3c0b7ef53d0cedca7d835a3fc61b0eb3f99022e343f.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/ai-effect-on-freelance-work/",
+      "reason": "蓝色中央被左上与右侧浅粉弧形柔光围绕，淡紫过渡连贯，柔焦色带宽阔；原图文字保留，参考完整渐变底色与留白。",
+      "tags": [
+        "天蓝、浅粉、淡紫",
+        "渐变背景参考"
+      ],
+      "prompt": "横向抽象渐变背景，使用天蓝、浅粉、淡紫配色。蓝色中央被左上与右侧浅粉弧形柔光围绕，淡紫过渡连贯，柔焦色带宽阔。整体明亮清透，光场自然漫射，色块之间连续融合，保留细微均匀颗粒，中央与上方预留宽阔低细节文案空间。无文字、无标志、无人物、无界面、无图表、无具象物体，避免脏灰暗块与硬边分割。",
+      "collectedAt": "2026-11-23"
+    },
+    {
+      "id": "behance-192995345-2815b7",
+      "category": "character-action",
+      "title": "双手撑地的低蹲前倾",
+      "src": "assets/inspiration-inbox/144562507ab9eee90af8441957b87430cbcae5bce250be9269f258b0592cc667.jpg",
+      "previewSrc": "assets/inspiration-previews/144562507ab9eee90af8441957b87430cbcae5bce250be9269f258b0592cc667.webp",
+      "source": "Behance",
+      "sourceUrl": "https://www.behance.net/gallery/192995345/Red-mood",
+      "reason": "双手支点与打开的膝盖形成清晰稳定构图，鞋履和手指完整留在画面内，便于参考前倾重心。",
+      "tags": [
+        "低蹲",
+        "双手撑地",
+        "全身"
+      ],
+      "prompt": "竖幅全身时尚摄影，灰色无缝影棚，柔和侧光，正面略高机位。人物双脚分开、双腿向外深蹲，躯干前倾，双臂自然伸直垂在两腿之间，两只手张掌按在脚前地面，抬头望向镜头。双膝与肩部形成稳定三角形，双手处于较近的前景，五指、双足、头部完整保留，四周适当留白。无文字、无标志、无水印、无其他人物。",
+      "collectedAt": "2026-11-23"
+    },
+    {
+      "id": "openai-introducing-shirudo",
+      "category": "model-launch-background",
+      "title": "暖橙弧形光带与浅杏留白",
+      "src": "assets/inspiration-inbox/4e8df67e3290a6b84fe4714b88ac50fc3458074a9ab1ba4fc173f0f8752a5598.png",
+      "previewSrc": "assets/inspiration-previews/4e8df67e3290a6b84fe4714b88ac50fc3458074a9ab1ba4fc173f0f8752a5598.webp",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/introducing-shirudo/",
+      "reason": "完整暖橙色场与宽弧形走势清楚，中央浅杏区域适合留白，保留封面标题和标志。",
+      "tags": [
+        "暖橙渐变",
+        "弧形光带"
+      ],
+      "prompt": "横向抽象渐变背景，采用暖橙、杏黄与浅桃粉配色。宽弧形橙色光带从左上弯向右下，中央与上缘浅杏柔光自然漫射，右侧和左下浅桃粉缓慢融入。整体明亮饱满，边界柔和连续，附带细微均匀颗粒，中央保留大面积低细节文案留白。无文字、无标志、无人物、无界面、无图表、无具象物体，避免灰脏暗块和生硬分割。",
+      "collectedAt": "2026-11-24"
+    },
+    {
+      "id": "pinterest-618400592605063151",
+      "category": "character-action",
+      "title": "转身低蹲的单手撑地",
+      "src": "assets/inspiration-inbox/e367a57fd5305023c956db43dc6dd9f5f21337e9c3de8c4983c269b8e9cb056a.jpg",
+      "previewSrc": "assets/inspiration-previews/e367a57fd5305023c956db43dc6dd9f5f21337e9c3de8c4983c269b8e9cb056a.webp",
+      "source": "Pinterest",
+      "sourceUrl": "https://www.pinterest.com/pin/618400592605063151/",
+      "reason": "撑地手掌、鞋履和膝盖位置完整，身体扭转与单侧手臂支点清楚，背景干净。",
+      "tags": [
+        "深蹲",
+        "单手撑地",
+        "全身"
+      ],
+      "prompt": "商业运动人像，竖幅全身构图，纯浅灰无缝影棚，柔和均匀侧光与轻微地面投影。人物双腿分开深蹲，两脚完整着地，一只手五指张开撑在地面上，另一只手随伸直的手臂自然垂在膝盖之间，躯干向一侧轻微转动，头侧转看向肩外。双膝和手掌形成稳定支撑三角，双手手指、双足和头顶完整留在画面内，人物四周留白，无文字、无标志、无水印、无其他人物。",
+      "collectedAt": "2026-11-24"
+    },
+    {
+      "id": "behance-215116983-456a12215116983",
+      "category": "character-action",
+      "title": "低蹲抬头的单手托颏",
+      "src": "assets/inspiration-inbox/80e89254f4264d4fb9e7baec3a0fd7ea48fd24f64a843332e77753bc05352246.jpg",
+      "previewSrc": "assets/inspiration-previews/80e89254f4264d4fb9e7baec3a0fd7ea48fd24f64a843332e77753bc05352246.webp",
+      "source": "Behance",
+      "sourceUrl": "https://www.behance.net/gallery/215116983/Business-contrast",
+      "reason": "低蹲时双足支撑、膝盖外展和一高一低双臂关系明确；头顶、手指、双足完整，背景干净。",
+      "tags": [
+        "低蹲",
+        "单手托颏",
+        "低机位",
+        "全身"
+      ],
+      "prompt": "商业时尚人像摄影，竖幅全身构图，纯白无缝影棚，柔和均匀侧光，脚下浅灰自然投影。人物双腿分开低蹲，双膝向两侧外展，双脚前掌着地、脚跟轻抬；一只手屈肘抬起，以指尖轻触下颏，另一只手臂在两膝之间自然垂下，手指放松伸展。上身略前倾，头抬起并侧望上方。接近正面略低机位，人物居中偏下，头顶保留大面积留白，双手手指、双足、头顶均完整入镜，四肢比例自然，关节关系清晰。无文字、无标志、无水印、无其他人物。",
+      "collectedAt": "2026-11-26"
     }
   ]
 }

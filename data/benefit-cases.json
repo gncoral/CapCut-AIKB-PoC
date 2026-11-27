@@ -1,0 +1,692 @@
+[
+  {
+    "id": "rights-case-01",
+    "title": "CapCut 去水印",
+    "kind": "compare",
+    "eyebrow": "BEFORE / AFTER",
+    "summary": "以同一人物的 Before / After 对比，说明会员去水印权益。",
+    "use": "去水印、高清导出、美颜美体",
+    "structure": [
+      "同一素材的原始状态",
+      "处理后的结果",
+      "一处清楚的效果差异"
+    ],
+    "examples": [
+      "CapCut 去水印",
+      "剪映 / CapCut 高清导出",
+      "剪映 美颜美体"
+    ],
+    "tip": "保留相同主体与构图，让用户直接识别效果变化。",
+    "sourceUrl": "https://bytedance.larkoffice.com/wiki/Z5PHwZwxhiTzdokO9MNcl7hdnGe",
+    "typeTitle": "效果对比型",
+    "brand": "CapCut",
+    "src": "assets/guide-library/rights-case-01.png",
+    "previewSrc": "assets/guide-library/rights-case-01.jpg",
+    "sha256": "cd24e3624f573138981a850b610d210797b1ac5311f78938743576177dcebc1f",
+    "originalSize": [
+      1179,
+      2556
+    ],
+    "sourceCaption": "CapCut 去水印"
+  },
+  {
+    "id": "rights-case-02",
+    "title": "剪映 高清导出视频",
+    "kind": "compare",
+    "eyebrow": "BEFORE / AFTER",
+    "summary": "用 480P 与 HD 的人物画面对比，直观呈现清晰度提升。",
+    "use": "去水印、高清导出、美颜美体",
+    "structure": [
+      "同一素材的原始状态",
+      "处理后的结果",
+      "一处清楚的效果差异"
+    ],
+    "examples": [
+      "CapCut 去水印",
+      "剪映 / CapCut 高清导出",
+      "剪映 美颜美体"
+    ],
+    "tip": "保留相同主体与构图，让用户直接识别效果变化。",
+    "sourceUrl": "https://bytedance.larkoffice.com/wiki/Z5PHwZwxhiTzdokO9MNcl7hdnGe",
+    "typeTitle": "效果对比型",
+    "brand": "剪映",
+    "src": "assets/guide-library/rights-case-02.png",
+    "previewSrc": "assets/guide-library/rights-case-02.jpg",
+    "sha256": "9031af00de390b3f2353d060a4079fe7592324769944995b99b8dbbeffaf3cc7",
+    "originalSize": [
+      1179,
+      2553
+    ],
+    "sourceCaption": "剪映 高清导出视频"
+  },
+  {
+    "id": "rights-case-03",
+    "title": "CapCut 高清导出视频",
+    "kind": "compare",
+    "eyebrow": "BEFORE / AFTER",
+    "summary": "将高清能力的前后结果与会员权益承接放在同一画面。",
+    "use": "去水印、高清导出、美颜美体",
+    "structure": [
+      "同一素材的原始状态",
+      "处理后的结果",
+      "一处清楚的效果差异"
+    ],
+    "examples": [
+      "CapCut 去水印",
+      "剪映 / CapCut 高清导出",
+      "剪映 美颜美体"
+    ],
+    "tip": "保留相同主体与构图，让用户直接识别效果变化。",
+    "sourceUrl": "https://bytedance.larkoffice.com/wiki/Z5PHwZwxhiTzdokO9MNcl7hdnGe",
+    "typeTitle": "效果对比型",
+    "brand": "CapCut",
+    "src": "assets/guide-library/rights-case-03.png",
+    "previewSrc": "assets/guide-library/rights-case-03.jpg",
+    "sha256": "7cb95d1d2df6c615b41966fd59b6b5dd34a41aa67560d4c5f4bb2bec553ff940",
+    "originalSize": [
+      1179,
+      2556
+    ],
+    "sourceCaption": "CC 高清导出视频"
+  },
+  {
+    "id": "rights-case-04",
+    "title": "剪映 美颜美体",
+    "kind": "compare",
+    "eyebrow": "BEFORE / AFTER",
+    "summary": "以人物效果对照表现美颜美体能力，保留清楚的前后关系。",
+    "use": "去水印、高清导出、美颜美体",
+    "structure": [
+      "同一素材的原始状态",
+      "处理后的结果",
+      "一处清楚的效果差异"
+    ],
+    "examples": [
+      "CapCut 去水印",
+      "剪映 / CapCut 高清导出",
+      "剪映 美颜美体"
+    ],
+    "tip": "保留相同主体与构图，让用户直接识别效果变化。",
+    "sourceUrl": "https://bytedance.larkoffice.com/wiki/Z5PHwZwxhiTzdokO9MNcl7hdnGe",
+    "typeTitle": "效果对比型",
+    "brand": "剪映",
+    "src": "assets/guide-library/rights-case-04.png",
+    "previewSrc": "assets/guide-library/rights-case-04.jpg",
+    "sha256": "26a42087dcb03fced88025b0cc40449e879b1c942864597e38a671a76b986ffb",
+    "originalSize": [
+      1179,
+      2553
+    ],
+    "sourceCaption": "剪映 美颜美体"
+  },
+  {
+    "id": "rights-case-05",
+    "title": "剪映 AI 文字成片",
+    "kind": "process",
+    "eyebrow": "INPUT / PROCESS / RESULT",
+    "summary": "把文字输入与生成结果相连，说明一段文案如何变成视频。",
+    "use": "AI 成片、文字成片、智能字幕、AI 剪辑",
+    "structure": [
+      "输入素材或需求",
+      "关键操作与生成过程",
+      "最终输出结果"
+    ],
+    "examples": [
+      "剪映 AI 成片",
+      "剪映 / CapCut AI 剪辑助手",
+      "剪映 智能字幕、AI 转场"
+    ],
+    "tip": "选取最能说明能力的步骤，减少无关界面信息。",
+    "sourceUrl": "https://bytedance.larkoffice.com/wiki/Z5PHwZwxhiTzdokO9MNcl7hdnGe",
+    "typeTitle": "功能说明型",
+    "brand": "剪映",
+    "src": "assets/guide-library/rights-case-05.png",
+    "previewSrc": "assets/guide-library/rights-case-05.jpg",
+    "sha256": "1662ea09a3e9a6a60043d6d75e6843903bb939af387509fa748b501d3d5d3512",
+    "originalSize": [
+      1179,
+      2553
+    ],
+    "sourceCaption": "剪映 AI文字成片"
+  },
+  {
+    "id": "rights-case-06",
+    "title": "剪映 AI 剪辑助手",
+    "kind": "process",
+    "eyebrow": "INPUT / PROCESS / RESULT",
+    "summary": "通过操作过程与结果，让用户理解 AI 辅助剪辑的能力。",
+    "use": "AI 成片、文字成片、智能字幕、AI 剪辑",
+    "structure": [
+      "输入素材或需求",
+      "关键操作与生成过程",
+      "最终输出结果"
+    ],
+    "examples": [
+      "剪映 AI 成片",
+      "剪映 / CapCut AI 剪辑助手",
+      "剪映 智能字幕、AI 转场"
+    ],
+    "tip": "选取最能说明能力的步骤，减少无关界面信息。",
+    "sourceUrl": "https://bytedance.larkoffice.com/wiki/Z5PHwZwxhiTzdokO9MNcl7hdnGe",
+    "typeTitle": "功能说明型",
+    "brand": "剪映",
+    "src": "assets/guide-library/rights-case-06.png",
+    "previewSrc": "assets/guide-library/rights-case-06.jpg",
+    "sha256": "3ea89e7fe536c5108a79327ed5ba5ef78082a3b11b1e346119ca0863c99e2e6d",
+    "originalSize": [
+      1179,
+      2553
+    ],
+    "sourceCaption": "剪映 AI剪辑助手"
+  },
+  {
+    "id": "rights-case-07",
+    "title": "CapCut AI 剪辑助手",
+    "kind": "process",
+    "eyebrow": "INPUT / PROCESS / RESULT",
+    "summary": "以具体功能步骤说明 AI 剪辑助手的使用价值。",
+    "use": "AI 成片、文字成片、智能字幕、AI 剪辑",
+    "structure": [
+      "输入素材或需求",
+      "关键操作与生成过程",
+      "最终输出结果"
+    ],
+    "examples": [
+      "剪映 AI 成片",
+      "剪映 / CapCut AI 剪辑助手",
+      "剪映 智能字幕、AI 转场"
+    ],
+    "tip": "选取最能说明能力的步骤，减少无关界面信息。",
+    "sourceUrl": "https://bytedance.larkoffice.com/wiki/Z5PHwZwxhiTzdokO9MNcl7hdnGe",
+    "typeTitle": "功能说明型",
+    "brand": "CapCut",
+    "src": "assets/guide-library/rights-case-07.png",
+    "previewSrc": "assets/guide-library/rights-case-07.jpg",
+    "sha256": "a4e08607fe3f3bb063b8af1c45968d29ef4fe301f1bf3e460860242011365cfe",
+    "originalSize": [
+      1179,
+      2556
+    ],
+    "sourceCaption": "CC AI剪辑助手"
+  },
+  {
+    "id": "rights-case-08",
+    "title": "剪映 一次生成多个",
+    "kind": "process",
+    "eyebrow": "INPUT / PROCESS / RESULT",
+    "summary": "把多条生成结果同时呈现，说明会员批量生成能力。",
+    "use": "AI 成片、文字成片、智能字幕、AI 剪辑",
+    "structure": [
+      "输入素材或需求",
+      "关键操作与生成过程",
+      "最终输出结果"
+    ],
+    "examples": [
+      "剪映 AI 成片",
+      "剪映 / CapCut AI 剪辑助手",
+      "剪映 智能字幕、AI 转场"
+    ],
+    "tip": "选取最能说明能力的步骤，减少无关界面信息。",
+    "sourceUrl": "https://bytedance.larkoffice.com/wiki/Z5PHwZwxhiTzdokO9MNcl7hdnGe",
+    "typeTitle": "功能说明型",
+    "brand": "剪映",
+    "src": "assets/guide-library/rights-case-08.png",
+    "previewSrc": "assets/guide-library/rights-case-08.jpg",
+    "sha256": "c2f35d4567d7d0e7a3fef95d9db70cf20be1a20ad0c8b8f1193d7ebffd840f44",
+    "originalSize": [
+      1179,
+      2553
+    ],
+    "sourceCaption": "剪映 解锁一次生成多个"
+  },
+  {
+    "id": "rights-case-09",
+    "title": "CapCut 生成 10s 视频",
+    "kind": "process",
+    "eyebrow": "INPUT / PROCESS / RESULT",
+    "summary": "将生成结果与时长能力放在一起，说明可获得的具体输出。",
+    "use": "AI 成片、文字成片、智能字幕、AI 剪辑",
+    "structure": [
+      "输入素材或需求",
+      "关键操作与生成过程",
+      "最终输出结果"
+    ],
+    "examples": [
+      "剪映 AI 成片",
+      "剪映 / CapCut AI 剪辑助手",
+      "剪映 智能字幕、AI 转场"
+    ],
+    "tip": "选取最能说明能力的步骤，减少无关界面信息。",
+    "sourceUrl": "https://bytedance.larkoffice.com/wiki/Z5PHwZwxhiTzdokO9MNcl7hdnGe",
+    "typeTitle": "功能说明型",
+    "brand": "CapCut",
+    "src": "assets/guide-library/rights-case-09.png",
+    "previewSrc": "assets/guide-library/rights-case-09.jpg",
+    "sha256": "7940240575915aaa8a46c54f5fd3bbb5caacc24e26059ea346614c0ad4a4b35c",
+    "originalSize": [
+      1179,
+      2556
+    ],
+    "sourceCaption": "CC 生成10s视频"
+  },
+  {
+    "id": "rights-case-10",
+    "title": "剪映 智能字幕",
+    "kind": "process",
+    "eyebrow": "INPUT / PROCESS / RESULT",
+    "summary": "以视频与字幕结果，展示自动生成字幕的功能。",
+    "use": "AI 成片、文字成片、智能字幕、AI 剪辑",
+    "structure": [
+      "输入素材或需求",
+      "关键操作与生成过程",
+      "最终输出结果"
+    ],
+    "examples": [
+      "剪映 AI 成片",
+      "剪映 / CapCut AI 剪辑助手",
+      "剪映 智能字幕、AI 转场"
+    ],
+    "tip": "选取最能说明能力的步骤，减少无关界面信息。",
+    "sourceUrl": "https://bytedance.larkoffice.com/wiki/Z5PHwZwxhiTzdokO9MNcl7hdnGe",
+    "typeTitle": "功能说明型",
+    "brand": "剪映",
+    "src": "assets/guide-library/rights-case-10.png",
+    "previewSrc": "assets/guide-library/rights-case-10.jpg",
+    "sha256": "8efe93f36f3e11312466b2e905797202b0256aba53fa670db208300cabb91a7e",
+    "originalSize": [
+      1170,
+      2763
+    ],
+    "sourceCaption": "剪映 智能字幕"
+  },
+  {
+    "id": "rights-case-11",
+    "title": "剪映 智能剪辑",
+    "kind": "process",
+    "eyebrow": "INPUT / PROCESS / RESULT",
+    "summary": "用可见的剪辑操作与输出，解释智能剪辑功能。",
+    "use": "AI 成片、文字成片、智能字幕、AI 剪辑",
+    "structure": [
+      "输入素材或需求",
+      "关键操作与生成过程",
+      "最终输出结果"
+    ],
+    "examples": [
+      "剪映 AI 成片",
+      "剪映 / CapCut AI 剪辑助手",
+      "剪映 智能字幕、AI 转场"
+    ],
+    "tip": "选取最能说明能力的步骤，减少无关界面信息。",
+    "sourceUrl": "https://bytedance.larkoffice.com/wiki/Z5PHwZwxhiTzdokO9MNcl7hdnGe",
+    "typeTitle": "功能说明型",
+    "brand": "剪映",
+    "src": "assets/guide-library/rights-case-11.png",
+    "previewSrc": "assets/guide-library/rights-case-11.jpg",
+    "sha256": "968a6e103234d8096710134c6ca7145769ffae9808ad6e75519de980eb6c64d7",
+    "originalSize": [
+      1170,
+      2763
+    ],
+    "sourceCaption": "剪映 智能剪辑"
+  },
+  {
+    "id": "rights-case-12",
+    "title": "剪映 删除冗杂词",
+    "kind": "process",
+    "eyebrow": "INPUT / PROCESS / RESULT",
+    "summary": "通过语句与处理后的结果，解释移除冗余口语的能力。",
+    "use": "AI 成片、文字成片、智能字幕、AI 剪辑",
+    "structure": [
+      "输入素材或需求",
+      "关键操作与生成过程",
+      "最终输出结果"
+    ],
+    "examples": [
+      "剪映 AI 成片",
+      "剪映 / CapCut AI 剪辑助手",
+      "剪映 智能字幕、AI 转场"
+    ],
+    "tip": "选取最能说明能力的步骤，减少无关界面信息。",
+    "sourceUrl": "https://bytedance.larkoffice.com/wiki/Z5PHwZwxhiTzdokO9MNcl7hdnGe",
+    "typeTitle": "功能说明型",
+    "brand": "剪映",
+    "src": "assets/guide-library/rights-case-12.png",
+    "previewSrc": "assets/guide-library/rights-case-12.jpg",
+    "sha256": "09500e46ee918a1415434df33f592498d0d82167b13ea8fefc53166956a0c337",
+    "originalSize": [
+      1170,
+      2763
+    ],
+    "sourceCaption": "剪映 删除冗杂词"
+  },
+  {
+    "id": "rights-case-13",
+    "title": "剪映 AI 转场",
+    "kind": "process",
+    "eyebrow": "INPUT / PROCESS / RESULT",
+    "summary": "用画面衔接与生成过程，说明 AI 转场的作用。",
+    "use": "AI 成片、文字成片、智能字幕、AI 剪辑",
+    "structure": [
+      "输入素材或需求",
+      "关键操作与生成过程",
+      "最终输出结果"
+    ],
+    "examples": [
+      "剪映 AI 成片",
+      "剪映 / CapCut AI 剪辑助手",
+      "剪映 智能字幕、AI 转场"
+    ],
+    "tip": "选取最能说明能力的步骤，减少无关界面信息。",
+    "sourceUrl": "https://bytedance.larkoffice.com/wiki/Z5PHwZwxhiTzdokO9MNcl7hdnGe",
+    "typeTitle": "功能说明型",
+    "brand": "剪映",
+    "src": "assets/guide-library/rights-case-13.png",
+    "previewSrc": "assets/guide-library/rights-case-13.jpg",
+    "sha256": "6d0b5da23c6fefc0e98f38dc6e00a6acd8259fa10fca743eb88f98601627b1d0",
+    "originalSize": [
+      1179,
+      2553
+    ],
+    "sourceCaption": "剪映 AI转场功能"
+  },
+  {
+    "id": "rights-case-14",
+    "title": "CapCut 积分生成",
+    "kind": "process",
+    "eyebrow": "INPUT / PROCESS / RESULT",
+    "summary": "将积分补充与 AI 生成用途关联，解释购买后的具体能力。",
+    "use": "AI 成片、文字成片、智能字幕、AI 剪辑",
+    "structure": [
+      "输入素材或需求",
+      "关键操作与生成过程",
+      "最终输出结果"
+    ],
+    "examples": [
+      "剪映 AI 成片",
+      "剪映 / CapCut AI 剪辑助手",
+      "剪映 智能字幕、AI 转场"
+    ],
+    "tip": "选取最能说明能力的步骤，减少无关界面信息。",
+    "sourceUrl": "https://bytedance.larkoffice.com/wiki/Z5PHwZwxhiTzdokO9MNcl7hdnGe",
+    "typeTitle": "功能说明型",
+    "brand": "CapCut",
+    "src": "assets/guide-library/rights-case-14.png",
+    "previewSrc": "assets/guide-library/rights-case-14.jpg",
+    "sha256": "ad85164fb80169cb06669a35da32c07db8983357a1689c5173570ecf0f7f62e2",
+    "originalSize": [
+      1179,
+      2556
+    ],
+    "sourceCaption": "CC 积分不足购买积分使用genai生成"
+  },
+  {
+    "id": "rights-case-15",
+    "title": "剪映 海量模板",
+    "kind": "content",
+    "eyebrow": "MORE TO EXPLORE",
+    "summary": "以真实模板阵列呈现内容丰富度，让权益内容看得见。",
+    "use": "海量模板、商用音乐、商用字体、团队空间",
+    "structure": [
+      "有代表性的内容卡片",
+      "素材阵列或展开关系",
+      "数量、容量等权益信息"
+    ],
+    "examples": [
+      "剪映 海量模板",
+      "剪映 超大团队空间",
+      "剪映 / CapCut 商用音乐库"
+    ],
+    "tip": "优先使用真实线上素材，呈现内容的丰富度和品牌调性。",
+    "sourceUrl": "https://bytedance.larkoffice.com/wiki/Z5PHwZwxhiTzdokO9MNcl7hdnGe",
+    "typeTitle": "内容扩展型",
+    "brand": "剪映",
+    "src": "assets/guide-library/rights-case-15.png",
+    "previewSrc": "assets/guide-library/rights-case-15.jpg",
+    "sha256": "ead3ae53e472dd9cd36f430827d0f69d09a472e55f01657aeb4f72f45bf07319",
+    "originalSize": [
+      1170,
+      2763
+    ],
+    "sourceCaption": "剪映 海量模板"
+  },
+  {
+    "id": "rights-case-16",
+    "title": "剪映 超大团队空间",
+    "kind": "content",
+    "eyebrow": "MORE TO EXPLORE",
+    "summary": "将空间容量与团队使用场景联系，呈现扩容价值。",
+    "use": "海量模板、商用音乐、商用字体、团队空间",
+    "structure": [
+      "有代表性的内容卡片",
+      "素材阵列或展开关系",
+      "数量、容量等权益信息"
+    ],
+    "examples": [
+      "剪映 海量模板",
+      "剪映 超大团队空间",
+      "剪映 / CapCut 商用音乐库"
+    ],
+    "tip": "优先使用真实线上素材，呈现内容的丰富度和品牌调性。",
+    "sourceUrl": "https://bytedance.larkoffice.com/wiki/Z5PHwZwxhiTzdokO9MNcl7hdnGe",
+    "typeTitle": "内容扩展型",
+    "brand": "剪映",
+    "src": "assets/guide-library/rights-case-16.png",
+    "previewSrc": "assets/guide-library/rights-case-16.jpg",
+    "sha256": "2c5ce2650e10f634ec7b8fb6d696dab5920fa2e5a3e164718cb38fc5ae539bd6",
+    "originalSize": [
+      1170,
+      2763
+    ],
+    "sourceCaption": "剪映 超大团队空间"
+  },
+  {
+    "id": "rights-case-17",
+    "title": "剪映 商用音乐库",
+    "kind": "content",
+    "eyebrow": "MORE TO EXPLORE",
+    "summary": "用音乐相关视觉与内容列表，展示商用音乐权益。",
+    "use": "海量模板、商用音乐、商用字体、团队空间",
+    "structure": [
+      "有代表性的内容卡片",
+      "素材阵列或展开关系",
+      "数量、容量等权益信息"
+    ],
+    "examples": [
+      "剪映 海量模板",
+      "剪映 超大团队空间",
+      "剪映 / CapCut 商用音乐库"
+    ],
+    "tip": "优先使用真实线上素材，呈现内容的丰富度和品牌调性。",
+    "sourceUrl": "https://bytedance.larkoffice.com/wiki/Z5PHwZwxhiTzdokO9MNcl7hdnGe",
+    "typeTitle": "内容扩展型",
+    "brand": "剪映",
+    "src": "assets/guide-library/rights-case-17.png",
+    "previewSrc": "assets/guide-library/rights-case-17.jpg",
+    "sha256": "a62a101ab7a3f11ffe41af41805a081d1bf2479ab449f1923863ff8f1523d166",
+    "originalSize": [
+      1179,
+      2553
+    ],
+    "sourceCaption": "剪映 商用音乐库"
+  },
+  {
+    "id": "rights-case-18",
+    "title": "CapCut 商用音乐库",
+    "kind": "content",
+    "eyebrow": "MORE TO EXPLORE",
+    "summary": "将音乐内容的丰富性与会员权益放在同一承接画面。",
+    "use": "海量模板、商用音乐、商用字体、团队空间",
+    "structure": [
+      "有代表性的内容卡片",
+      "素材阵列或展开关系",
+      "数量、容量等权益信息"
+    ],
+    "examples": [
+      "剪映 海量模板",
+      "剪映 超大团队空间",
+      "剪映 / CapCut 商用音乐库"
+    ],
+    "tip": "优先使用真实线上素材，呈现内容的丰富度和品牌调性。",
+    "sourceUrl": "https://bytedance.larkoffice.com/wiki/Z5PHwZwxhiTzdokO9MNcl7hdnGe",
+    "typeTitle": "内容扩展型",
+    "brand": "CapCut",
+    "src": "assets/guide-library/rights-case-18.png",
+    "previewSrc": "assets/guide-library/rights-case-18.jpg",
+    "sha256": "b2f22ad09e93239af58cee7283b188aa637546e4a8fbee0de82442720800d27b",
+    "originalSize": [
+      1179,
+      2556
+    ],
+    "sourceCaption": "CC 商用音乐库"
+  },
+  {
+    "id": "rights-case-19",
+    "title": "CapCut 看广告激励",
+    "kind": "member",
+    "eyebrow": "MEMBERSHIP / BENEFITS",
+    "summary": "将激励行为与可获得的权益相连，清楚表达兑换关系。",
+    "use": "VIP、SVIP、团队版、会员优惠与赠送权益",
+    "structure": [
+      "会员身份与品牌标识",
+      "核心权益卡片",
+      "能力、额度或优惠信息"
+    ],
+    "examples": [
+      "CapCut 多轨道权益",
+      "CapCut Ultra 多任务并行",
+      "Hypic 优惠下探"
+    ],
+    "tip": "先确认重点是会员身份还是某项权益，再决定画面主体。",
+    "sourceUrl": "https://bytedance.larkoffice.com/wiki/Z5PHwZwxhiTzdokO9MNcl7hdnGe",
+    "typeTitle": "会员权益型",
+    "brand": "CapCut",
+    "src": "assets/guide-library/rights-case-19.png",
+    "previewSrc": "assets/guide-library/rights-case-19.jpg",
+    "sha256": "9ce527a88be919613be3fcee92a1e87d9b8f4dd015d08d6f56bea969ff277294",
+    "originalSize": [
+      1179,
+      2556
+    ],
+    "sourceCaption": "CapCut 看广告激励"
+  },
+  {
+    "id": "rights-case-20",
+    "title": "CapCut 多轨道权益",
+    "kind": "member",
+    "eyebrow": "MEMBERSHIP / BENEFITS",
+    "summary": "以具体多轨道能力作为会员权益的视觉主体。",
+    "use": "VIP、SVIP、团队版、会员优惠与赠送权益",
+    "structure": [
+      "会员身份与品牌标识",
+      "核心权益卡片",
+      "能力、额度或优惠信息"
+    ],
+    "examples": [
+      "CapCut 多轨道权益",
+      "CapCut Ultra 多任务并行",
+      "Hypic 优惠下探"
+    ],
+    "tip": "先确认重点是会员身份还是某项权益，再决定画面主体。",
+    "sourceUrl": "https://bytedance.larkoffice.com/wiki/Z5PHwZwxhiTzdokO9MNcl7hdnGe",
+    "typeTitle": "会员权益型",
+    "brand": "CapCut",
+    "src": "assets/guide-library/rights-case-20.png",
+    "previewSrc": "assets/guide-library/rights-case-20.jpg",
+    "sha256": "82c7f8fdaf40dbcdcd3a8585e5775f798a2129628dcadc94c19367cdcfb4d21b",
+    "originalSize": [
+      1125,
+      2436
+    ],
+    "sourceCaption": "CapCut 多轨道圈人转免"
+  },
+  {
+    "id": "rights-case-21",
+    "title": "CapCut Ultra 多任务并行",
+    "kind": "member",
+    "eyebrow": "MEMBERSHIP / BENEFITS",
+    "summary": "以多项任务并行的能力展示，说明会员档位的具体价值。",
+    "use": "VIP、SVIP、团队版、会员优惠与赠送权益",
+    "structure": [
+      "会员身份与品牌标识",
+      "核心权益卡片",
+      "能力、额度或优惠信息"
+    ],
+    "examples": [
+      "CapCut 多轨道权益",
+      "CapCut Ultra 多任务并行",
+      "Hypic 优惠下探"
+    ],
+    "tip": "先确认重点是会员身份还是某项权益，再决定画面主体。",
+    "sourceUrl": "https://bytedance.larkoffice.com/wiki/Z5PHwZwxhiTzdokO9MNcl7hdnGe",
+    "typeTitle": "会员权益型",
+    "brand": "CapCut",
+    "src": "assets/guide-library/rights-case-21.png",
+    "previewSrc": "assets/guide-library/rights-case-21.jpg",
+    "sha256": "a24ae6149a949a3779847d8314189e199d34e6909cf7537a180599e3c52e0c7f",
+    "originalSize": [
+      1125,
+      2436
+    ],
+    "sourceCaption": "CapCut Ultra多任务并行"
+  },
+  {
+    "id": "rights-case-22",
+    "title": "Hypic 优惠下探 · 方案一",
+    "kind": "member",
+    "eyebrow": "MEMBERSHIP / BENEFITS",
+    "summary": "将会员优惠与订阅承接结合，突出购买条件与权益。",
+    "use": "VIP、SVIP、团队版、会员优惠与赠送权益",
+    "structure": [
+      "会员身份与品牌标识",
+      "核心权益卡片",
+      "能力、额度或优惠信息"
+    ],
+    "examples": [
+      "CapCut 多轨道权益",
+      "CapCut Ultra 多任务并行",
+      "Hypic 优惠下探"
+    ],
+    "tip": "先确认重点是会员身份还是某项权益，再决定画面主体。",
+    "sourceUrl": "https://bytedance.larkoffice.com/wiki/Z5PHwZwxhiTzdokO9MNcl7hdnGe",
+    "typeTitle": "会员权益型",
+    "brand": "Hypic",
+    "src": "assets/guide-library/rights-case-22.png",
+    "previewSrc": "assets/guide-library/rights-case-22.jpg",
+    "sha256": "2ee48ba8f4597b438f11068f7a2ffc404c9c0e70fdfeccd7aa3a66c19ac83214",
+    "originalSize": [
+      590,
+      1278
+    ],
+    "sourceCaption": "Hypic 优惠下探"
+  },
+  {
+    "id": "rights-case-23",
+    "title": "Hypic 优惠下探 · 方案二",
+    "kind": "member",
+    "eyebrow": "MEMBERSHIP / BENEFITS",
+    "summary": "同一会员优惠场景的另一版视觉表达。",
+    "use": "VIP、SVIP、团队版、会员优惠与赠送权益",
+    "structure": [
+      "会员身份与品牌标识",
+      "核心权益卡片",
+      "能力、额度或优惠信息"
+    ],
+    "examples": [
+      "CapCut 多轨道权益",
+      "CapCut Ultra 多任务并行",
+      "Hypic 优惠下探"
+    ],
+    "tip": "先确认重点是会员身份还是某项权益，再决定画面主体。",
+    "sourceUrl": "https://bytedance.larkoffice.com/wiki/Z5PHwZwxhiTzdokO9MNcl7hdnGe",
+    "typeTitle": "会员权益型",
+    "brand": "Hypic",
+    "src": "assets/guide-library/rights-case-23.png",
+    "previewSrc": "assets/guide-library/rights-case-23.jpg",
+    "sha256": "908a5fe126cad309c1f97617bae24acc73977ac7cc15feee4aa73f4629dd2d9e",
+    "originalSize": [
+      1179,
+      2556
+    ],
+    "sourceCaption": "Hypic 优惠下探 (1)"
+  }
+]

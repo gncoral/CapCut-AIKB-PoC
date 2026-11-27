@@ -1,0 +1,72 @@
+[
+  {
+    "code": "A1",
+    "title": "文字样式效果与选择",
+    "group": "素材应用",
+    "use": "字幕、花字、文字模板",
+    "structure": "已应用的成片效果 → 多种文字样式",
+    "nodeId": "29:3280",
+    "src": "assets/guide-library/appstore-A1.png",
+    "sourceUrl": "https://www.figma.com/design/tVqF8JpcQsLBgwfINfNQ2m/?node-id=29-3280"
+  },
+  {
+    "code": "A2",
+    "title": "特效贴纸效果与选择",
+    "group": "素材应用",
+    "use": "特效、滤镜、贴纸、氛围素材",
+    "structure": "主画面中的效果 → 可选素材列表",
+    "nodeId": "30:3244",
+    "src": "assets/guide-library/appstore-A2.png",
+    "sourceUrl": "https://www.figma.com/design/tVqF8JpcQsLBgwfINfNQ2m/?node-id=30-3244"
+  },
+  {
+    "code": "B1",
+    "title": "视频模板套用成片",
+    "group": "模板套用",
+    "use": "一键成片、视频模板、剪同款",
+    "structure": "完整成片 → 多种模板候选",
+    "nodeId": "30:3280",
+    "src": "assets/guide-library/appstore-B1.png",
+    "sourceUrl": "https://www.figma.com/design/tVqF8JpcQsLBgwfINfNQ2m/?node-id=30-3280"
+  },
+  {
+    "code": "B2",
+    "title": "图片模板套用效果",
+    "group": "模板套用",
+    "use": "AI 造型、写真、风格迁移",
+    "structure": "人物原图 → 效果 → 风格候选",
+    "nodeId": "30:3315",
+    "src": "assets/guide-library/appstore-B2.png",
+    "sourceUrl": "https://www.figma.com/design/tVqF8JpcQsLBgwfINfNQ2m/?node-id=30-3315"
+  },
+  {
+    "code": "C1",
+    "title": "AI 视频生成链路",
+    "group": "AI 生成",
+    "use": "文生视频、图生视频、AI 短片",
+    "structure": "参考图 + 提示词 + 参数 → 视频结果",
+    "nodeId": "30:3354",
+    "src": "assets/guide-library/appstore-C1.png",
+    "sourceUrl": "https://www.figma.com/design/tVqF8JpcQsLBgwfINfNQ2m/?node-id=30-3354"
+  },
+  {
+    "code": "C2",
+    "title": "AI 能力总览",
+    "group": "能力总览",
+    "use": "AI 工具箱、多能力集合入口",
+    "structure": "代表效果 → 多种能力入口矩阵",
+    "nodeId": "30:3386",
+    "src": "assets/guide-library/appstore-C2.png",
+    "sourceUrl": "https://www.figma.com/design/tVqF8JpcQsLBgwfINfNQ2m/?node-id=30-3386"
+  },
+  {
+    "code": "C3",
+    "title": "AI 图片生成方案",
+    "group": "AI 生成",
+    "use": "AI 生图、海报设计、商品图",
+    "structure": "素材或文字要求 → 主结果 → 多版方案",
+    "nodeId": "30:3428",
+    "src": "assets/guide-library/appstore-C3.png",
+    "sourceUrl": "https://www.figma.com/design/tVqF8JpcQsLBgwfINfNQ2m/?node-id=30-3428"
+  }
+]

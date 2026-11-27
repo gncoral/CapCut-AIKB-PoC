@@ -303,7 +303,10 @@ async function syncCharacterLibrary() {
     });
   }
 
-  await fs.writeFile(characterDataPath, `${JSON.stringify(characters, null, 2)}\n`, 'utf8');
+  // Keep approved imports when refreshing only the Figma-owned entries.
+  const syncedIds = new Set(characters.map(character => character.id));
+  const importedCharacters = existingCharacters.filter(character => character.source !== 'figma' && !String(character.id).startsWith('figma:') && !syncedIds.has(character.id));
+  await fs.writeFile(characterDataPath, `${JSON.stringify([...characters, ...importedCharacters], null, 2)}\n`, 'utf8');
   return { page: page.name, synced: characters.length, skipped: false };
 }
 

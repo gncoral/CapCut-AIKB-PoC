@@ -1,3 +1,4 @@
+import { renderSupplement } from './assets/dreamina-guidelines/dreamina.js?v=20261201';
 const CATEGORY_MODEL_LAUNCH = 'model-launch-background';
 const CATEGORY_CHARACTER = 'character-library';
 const CATEGORY_ACTION = 'character-action';
@@ -51,7 +52,7 @@ let characterLoadRequest = 0;
 
 const brandFamilies = {
   'jianying-capcut': ['剪映', 'CapCut'],
-  'jimeng-dreamina': ['即梦', 'Dreamina'],
+  'jimeng-dreamina': ['即梦', 'Dreamina', 'IP'],
   'xingtu-hypic': ['醒图', 'Hypic'],
   'xioyunqiao-pippit': ['小云雀', 'Pippit'],
 };
@@ -142,6 +143,8 @@ const brandFontList = document.querySelector('#brand-font-list');
 
 function renderBrandFonts(fonts = []) {
   brandFonts.hidden = !fonts.length;
+  brandFonts.open = false;
+  document.querySelector("#brand-fonts-title").textContent = `字体下载 · ${fonts.length}`;
   brandFontList.replaceChildren(...fonts.map(font => {
     const item = document.createElement('article');
     item.className = 'brand-font-item';
@@ -179,9 +182,12 @@ function renderBrandGuide(name) {
   brandGuideImage.hidden = !guide?.image;
   brandContentEmpty.hidden = Boolean(guide?.image);
   renderBrandFonts(guide?.fonts);
+  const hasSupplement = renderSupplement(name);
+  if (hasSupplement) { brandContentEmpty.hidden = true; brandSourcePending.hidden = true; }
+  document.querySelector("#brand-fonts-title").textContent = `字体下载 · ${brandFontList.children.length}`;
 
 
-  if (guide?.sourceUrl) brandSourceLink.href = guide.sourceUrl;
+  if (!hasSupplement && guide?.sourceUrl) brandSourceLink.href = guide.sourceUrl;
   if (guide?.image) {
     brandGuideImage.src = guide.image;
     brandGuideImage.alt = `${name}品牌规范速览`;
@@ -930,3 +936,5 @@ document.querySelector('#template-to-multilingual').addEventListener('click',sho
 await load();
 if(new URLSearchParams(location.search).get('category')){document.querySelector('[data-category="'+new URLSearchParams(location.search).get('category')+'"]')?.click();}
 if(new URLSearchParams(location.search).get('tool')==='appstore'){document.querySelector('[data-view="design-tools"]').click();document.querySelector('#open-appstore-tool').click();}
+
+if(new URLSearchParams(location.search).get("brand")){document.querySelector('[data-brand-family="jimeng-dreamina"]')?.click();brandSubnav.querySelectorAll("button").forEach(b=>{if(b.textContent===new URLSearchParams(location.search).get("brand"))b.click();});}
